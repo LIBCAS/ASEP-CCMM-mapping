@@ -1,42 +1,77 @@
-# ASEP DataCite → CCMM 2.0.0
+# Převod metadat ASEP z DataCite do CCMM 2.0.0
 
-Profil převádí deset XML exportů repozitáře ASEP do XML modelu CCMM 2.0.0. Vstup může používat jmenný prostor ASEP `http://datacite.org/schema/kernel-4e` nebo standardní DataCite `http://datacite.org/schema/kernel-4`. Každý vstup má stejnojmenný výstup v adresáři [examples/ccmm](examples/ccmm/).
+V tomto repozitáři najdete deset původních XML exportů z ASEP a jejich převedené verze ve formátu CCMM 2.0.0. Pokud si chcete výsledky jen prohlédnout nebo stáhnout, můžete je otevřít přímo na GitHubu.
 
-| Soubor | Obsah |
-|---|---|
-| [asep-to-ccmm.xsl](asep-to-ccmm.xsl) | Transformace XSLT 3.0 pro profil ASEP |
-| [examples/datacite](examples/datacite/) | Původní dodaná XML |
-| [examples/ccmm](examples/ccmm/) | Vygenerované záznamy CCMM |
-| [config/vocabularies.xml](config/vocabularies.xml) | Použité pojmy, jejich IRI a jazykové popisky |
-| [config/distributions.xml](config/distributions.xml) | Podklady ke stažitelným souborům, jejich velikosti a přístupu |
-| [docs/mapovani.md](docs/mapovani.md) | Mapovací pravidla, zdroje, předpoklady a rozsah |
-| [docs/overeni.tsv](docs/overeni.tsv) | Výsledek validace pro každý záznam |
+## Kde najdu výsledky
 
-## Převod
+| Co hledáte | Kde to najdete |
+| --- | --- |
+| Původní XML exporty z ASEP | [examples/datacite](examples/datacite/) |
+| Hotová XML ve formátu CCMM | [examples/ccmm](examples/ccmm/) |
+| Pravidla převodu jednotlivých polí, například názvu, autora, DOI nebo licence | [Dokumentace mapování](docs/mapovani.md) |
+| Výsledek kontroly každého záznamu | [Přehled ověření](docs/overeni.tsv) |
 
-Příkazy spusťte z kořene balíčku. Ověřená verze procesoru je [Saxon-HE 12.9](https://www.saxonica.com/download/java.xml) s Java 11 nebo novější. Nastavte `SAXON_CP` na classpath distribuce Saxonu včetně XML Resolveru. Pro reprodukci příkladů použijte datum `2026-12-14`. Pro nový převod použijte datum vytvoření nebo poslední změny výsledného záznamu CCMM.
+Původní a převedený soubor mají stejný název. Například [původní `example_08.xml`](examples/datacite/example_08.xml) odpovídá [převedenému `example_08.xml`](examples/ccmm/example_08.xml).
 
-```sh
-mkdir -p build/ccmm
-java -Djavax.xml.accessExternalDTD= -cp "$SAXON_CP" net.sf.saxon.Transform \
-  -dtd:off -s:examples/datacite -xsl:asep-to-ccmm.xsl \
-  -o:build/ccmm metadata-date=2026-12-14
+U tohoto příkladu uvádí původní XML rok publikace `2026`, ale datum vydání spadá do roku `2025`. Ve výstupu se používá rok `2025`, aby se shodoval s datem vydání. Původní hodnota `2026` je ve výstupu zachována v poznámce. Stejné pravidlo se uplatnilo u `example_09.xml`.
+
+## Jak převod funguje
+
+Soubor [`asep-to-ccmm.xsl`](asep-to-ccmm.xsl) převádí vstupní XML do struktury CCMM. Zpracuje export ASEP se jmenným prostorem `http://datacite.org/schema/kernel-4e` i vstup se standardním jmenným prostorem DataCite `http://datacite.org/schema/kernel-4`, pokud odpovídá používanému profilu ASEP.
+
+Transformace čte dva soubory v adresáři `config`:
+
+- [`vocabularies.xml`](config/vocabularies.xml) obsahuje mapování řízených hodnot, jako jsou jazyk, typ zdroje a přístupová práva.
+- [`distributions.xml`](config/distributions.xml) obsahuje údaje o souborech ke stažení, které v samotných exportech chybí nebo nejsou dostatečně přesné. Patří sem přímé odkazy, velikosti v bajtech a informace o přístupu.
+
+## Jak převod zopakovat
+
+Příkazy spusťte ve složce, kde je `asep-to-ccmm.xsl`. Na Windows můžete použít Git Bash. Budete potřebovat Javu 11 nebo novější. Ověřená verze procesoru je [Saxon-HE 12.9](https://www.saxonica.com/download/java.xml).
+
+Pokud Saxon ještě nemáte, stáhněte jej spolu s knihovnou XML Resolver do složky `build/tools`:
+
+```bash
+mkdir -p build/tools build/ccmm
+
+curl -fL 'https://repo.maven.apache.org/maven2/net/sf/saxon/Saxon-HE/12.9/Saxon-HE-12.9.jar' \
+  -o build/tools/Saxon-HE-12.9.jar
+
+curl -fL 'https://repo.maven.apache.org/maven2/org/xmlresolver/xmlresolver/5.3.3/xmlresolver-5.3.3.jar' \
+  -o build/tools/xmlresolver-5.3.3.jar
 ```
 
-K převodu jednoho záznamu použijte `-s:cesta/vstup.xml` a `-o:cesta/vystup.xml`. Pro další záznamy ASEP přidejte ověřený podklad podle DOI do `config/distributions.xml`, případně předejte absolutní URI jiné konfigurace jako parametr `distributions-uri`. Transformace čte oba konfigurační soubory lokálně. Stránky ani soubory repozitáře během převodu nestahuje.
+Potom spusťte převod:
 
-## Ověření
+```bash
+java -Djavax.xml.accessExternalDTD= -cp 'build/tools/*' net.sf.saxon.Transform \
+  -dtd:off \
+  -s:examples/datacite \
+  -xsl:asep-to-ccmm.xsl \
+  -o:build/ccmm \
+  metadata-date=2026-12-14
+```
 
-Validátor používá XSD 1.1 z vydání CCMM `v2.0.0` a porovnává například identifikátory, pořadí autorů, data, příbuzné zdroje, licence a distribuce se vstupy. Parametr `--datacite-schema` zapíná kontrolu vstupů po normalizaci jmenného prostoru proti DataCite 4.7. Schéma DataCite stáhněte s jeho adresářem `include` z [oficiální distribuce](https://schema.datacite.org/meta/kernel-4.7/).
+Nově vytvořená XML najdete v `build/ccmm`. Přiložené výstupy v `examples/ccmm` tak můžete použít k porovnání. Datum `2026-12-14` zadejte při opakování převodu příkladů. Pro nový převod použijte datum vytvoření nebo poslední změny výsledných metadat CCMM.
 
-```sh
+Pokud chcete převést jediný soubor, zadejte jeho cestu místo `-s:examples/datacite` a cestu k výslednému XML místo `-o:build/ccmm`. U nového exportu přidejte do `config/distributions.xml` ověřené údaje o souborech a přístupu pod odpovídajícím DOI. Bez těchto údajů se převod zastaví.
+
+## Jak ověřit výsledky
+
+Všech deset přiložených výstupů prošlo kontrolou proti XML schématu CCMM 2.0.0. Výsledek pro každý záznam je v [přehledu ověření](docs/overeni.tsv).
+
+Chcete-li kontrolu příkladů zopakovat, potřebujete Python 3 a schéma CCMM. První příkaz stáhne kopii schématu do složky `build/CCMM`.
+
+```bash
+mkdir -p build
 git clone --depth 1 --branch v2.0.0 https://github.com/techlib/CCMM.git build/CCMM
-python -m venv .venv
+
+python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements-validation.txt
-.venv/bin/python tools/validate.py --ccmm-schema build/CCMM/dataset/schema.xsd \
+.venv/bin/python tools/validate.py \
+  --ccmm-schema build/CCMM/dataset/schema.xsd \
   --results build/ccmm
 ```
 
-Schéma CCMM odkazuje na externí závislosti včetně GML a XML. Pokud je vzdálený import nedostupný, lze validátoru předat jeho původní lokální kopii pomocí opakovatelného parametru `--uri-map URL=CESTA`. Pro ověření již přiložených výstupů vynechte `--results`.
+Ve Windows použijte `python` místo `python3` a `.venv/Scripts/python.exe` místo `.venv/bin/python`. Jestli chcete zkontrolovat už přiložené výstupy bez nového převodu, vynechte celý parametr `--results build/ccmm`. Ve sloupci **CCMM 2.0.0 XSD 1.1** má být u všech deseti záznamů `OK`.
 
-Obsah balíčku lze přidat do samostatného repozitáře nebo do podadresáře existujícího repozitáře. Relativní cesty mezi transformací, konfigurací a příklady mají zůstat zachovány.
+Volitelným parametrem `--datacite-schema` lze ověřit také původní XML po sjednocení jmenného prostoru. Použijte `metadata.xsd` včetně složky `include` z [distribuce DataCite 4.7](https://schema.datacite.org/meta/kernel-4.7/). Pokud některý vzdálený import schématu CCMM není dostupný, validátoru lze předat jeho místní kopii pomocí parametru `--uri-map URL=CESTA`.
