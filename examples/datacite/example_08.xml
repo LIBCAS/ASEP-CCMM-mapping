@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resource xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://datacite.org/schema/kernel-4e" xsi:schemaLocation="http://datacite.org/schema/kernel-4 http://schema.datacite.org/meta/kernel-4/metadata.xsd">
+  <identifier identifierType="DOI">10.57680/asep.0640924</identifier>
+  <creators>
+    <creator>
+      <creatorName nameType="Personal">Lokšová, Terezie</creatorName>
+      <givenName>Terezie</givenName>
+      <familyName>Lokšová</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0002-3839-6683</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/U-3757-2019</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.scopus.com/authid/detail.uri?authorId=57191370418</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01hyg6578" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Philosophy</affiliation>
+    </creator>
+  </creators>
+  <titles>
+    <title xml:lang="cs">Anotovaná bibliografie. Interdisciplinární výzkum socioprostorových nerovností v urbánním kontextu</title>
+    <title titleType="TranslatedTitle" xml:lang="en">Annotated Bibliography. Interdisciplinary Research on Sociospatial Inequalities in the Urban Context</title>
+  </titles>
+  <publisher>ASEP Repository</publisher>
+  <publicationYear>2026</publicationYear>
+  <resourceType resourceTypeGeneral="Dataset">Dataset</resourceType>
+  <subjects>
+    <subject valueURI="">inequality</subject>
+    <subject valueURI="">social distinction</subject>
+    <subject valueURI="">gentrification</subject>
+    <subject subjectScheme="Fields of Science and Technology (FOS)" schemeURI="http://www.oecd.org/science/inno/38235147.pdf" valueURI="">FOS: History and Archaeology</subject>
+  </subjects>
+  <dates>
+    <date dateType="Issued">2025-11-06</date>
+  </dates>
+  <language>cs</language>
+  <version>2</version>
+  <alternateIdentifiers>
+    <alternateIdentifier alternateIdentifierType="Handle">https://hdl.handle.net/11104/0371181</alternateIdentifier>
+  </alternateIdentifiers>
+  <relatedIdentifiers>
+    <relatedIdentifier relatedIdentifierType="DOI" relationType="IsNewVersionOf">https://doi.org/10.57680/asep.0635698</relatedIdentifier>
+    <relatedIdentifier relatedIdentifierType="DOI" relationType="IsPreviousVersionOf">https://doi.org/10.57680/asep.0649980</relatedIdentifier>
+  </relatedIdentifiers>
+  <descriptions>
+    <description xml:lang="cs" descriptionType="Abstract">Anotovanou bibliografickou databázi vypracoval odborný tým FLÚ v rozsahu 106 položek shrnujících obsah vědecké literatury tematizované v přehledovém dokumentu „Stav poznání v oblasti studie prostoru nerovnosti“ (duben 2025).</description>
+    <description xml:lang="en" descriptionType="Abstract">The annotated bibliographic database was compiled by the expert team at Institute of Philosophy CAS and comprises 106 entries summarizing the content of scholarly literature discussed in the overview document “ State of Research on Sociospatial Inequalities in the Urban Context ” (April 2025).</description>
+  </descriptions>
+  <sizes>
+    <size>501.4 KB</size>
+  </sizes>
+  <rightsList>
+    <rights xml:lang="en" schemeURI="https://spdx.org/licenses/" rightsIdentifierScheme="SPDX" rightsIdentifier="CC-BY-4.0" rightsURI="https://creativecommons.org/licenses/by/4.0/legalcode">Creative Commons Attribution 4.0 International</rights>
+  </rightsList>
+  <fundingReferences>
+    <fundingReference>
+      <funderName>Ministry of Education, Youth and Sports (MEYS)</funderName>
+      <funderIdentifier funderIdentifierType="ROR">https://ror.org/037n8p820</funderIdentifier>
+      <awardNumber>EH23_025/0008735</awardNumber>
+      <awardTitle>Urbanita: nerovnost, adaptace a veřejný prostor měst v historické perspektivě</awardTitle>
+    </fundingReference>
+    <fundingReference>
+      <funderName>Czech Academy of Sciences</funderName>
+      <funderIdentifier funderIdentifierType="ROR">https://ror.org/053avzc18</funderIdentifier>
+      <awardNumber>RVO:67985955</awardNumber>
+    </fundingReference>
+  </fundingReferences>
+</resource>

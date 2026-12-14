@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resource xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://datacite.org/schema/kernel-4e" xsi:schemaLocation="http://datacite.org/schema/kernel-4 http://schema.datacite.org/meta/kernel-4/metadata.xsd">
+  <identifier identifierType="DOI">10.57680/asep.0655754</identifier>
+  <creators>
+    <creator>
+      <creatorName nameType="Personal">Hubáček, Tomáš</creatorName>
+      <givenName>Tomáš</givenName>
+      <familyName>Hubáček</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0003-0725-484X</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/02yhj4v17" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Physics</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Průša, Petr</creatorName>
+      <givenName>Petr</givenName>
+      <familyName>Průša</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0002-2766-2907</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/G-9324-2014</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/02yhj4v17" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Physics</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Hájek, František</creatorName>
+      <givenName>František</givenName>
+      <familyName>Hájek</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0002-9344-4174</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/02yhj4v17" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Physics</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Kotyková, Monika</creatorName>
+      <givenName>Monika</givenName>
+      <familyName>Kotyková</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0009-0008-6934-2080</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/02yhj4v17" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Physics</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Beitlerová, Alena</creatorName>
+      <givenName>Alena</givenName>
+      <familyName>Beitlerová</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0001-7979-5544</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/H-3349-2014</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/02yhj4v17" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Physics</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Batysta, Jan</creatorName>
+      <givenName>Jan</givenName>
+      <familyName>Batysta</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0002-4608-6175</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/02yhj4v17" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Physics</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Babin, Vladimir</creatorName>
+      <givenName>Vladimir</givenName>
+      <familyName>Babin</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0003-3072-2242</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/G-5668-2014</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/02yhj4v17" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Physics</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Jarý, Vítězslav</creatorName>
+      <givenName>Vítězslav</givenName>
+      <familyName>Jarý</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0002-5149-7307</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/H-3332-2014</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/02yhj4v17" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Physics</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Vaněk, T.</creatorName>
+      <givenName>T.</givenName>
+      <familyName>Vaněk</familyName>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Oswald, Jiří</creatorName>
+      <givenName>Jiří</givenName>
+      <familyName>Oswald</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0003-3332-2121</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/G-9721-2014</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/02yhj4v17" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Physics</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Slavická Zíková, Markéta</creatorName>
+      <givenName>Markéta</givenName>
+      <familyName>Slavická Zíková</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0001-7484-882X</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/02yhj4v17" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Physics</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Lachowski, A.</creatorName>
+      <givenName>A.</givenName>
+      <familyName>Lachowski</familyName>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Hospodková, Alice</creatorName>
+      <givenName>Alice</givenName>
+      <familyName>Hospodková</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0002-0053-1886</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/G-8812-2014</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.scopus.com/authid/detail.uri?authorId=6602257804</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/02yhj4v17" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Physics</affiliation>
+    </creator>
+  </creators>
+  <titles>
+    <title xml:lang="en">Scintillation Performance of InGaN/GaN Heterostructures under α, β, and γ Radiation – underlying data</title>
+  </titles>
+  <publisher>ASEP Repository</publisher>
+  <publicationYear>2026</publicationYear>
+  <resourceType resourceTypeGeneral="Dataset">Dataset</resourceType>
+  <subjects>
+    <subject valueURI="">InGaN/GaN heterostructure</subject>
+    <subject valueURI="">extracted light yield</subject>
+    <subject valueURI="">scintillation detector</subject>
+    <subject valueURI="">MOVPE</subject>
+    <subject valueURI="">ultrafast decay time</subject>
+    <subject subjectScheme="Fields of Science and Technology (FOS)" schemeURI="http://www.oecd.org/science/inno/38235147.pdf" valueURI="">FOS: Physical sciences</subject>
+  </subjects>
+  <dates>
+    <date dateType="Issued">2026-11-26</date>
+  </dates>
+  <language>en</language>
+  <alternateIdentifiers>
+    <alternateIdentifier alternateIdentifierType="Handle">https://hdl.handle.net/11104/0383595</alternateIdentifier>
+  </alternateIdentifiers>
+  <descriptions>
+    <description xml:lang="en" descriptionType="Abstract">This dataset contains the raw and processed measurement data underlying all figures of the article “Scintillation Performance of InGaN/GaN Heterostructures under α, β, and γ Radiation“. The article covers comparison of extracted light yield of three InGaN/GaN heterostructures, YAG:Ce, BGO, and P47 under various types of ionizing radiation, including low-energy beta radiation, alpha particles, and gamma radiation. More information about the content and structure of the dataset can be found in README.txt file.</description>
+  </descriptions>
+  <sizes>
+    <size>768.6 KB</size>
+    <size>11.7 KB</size>
+  </sizes>
+  <rightsList>
+    <rights xml:lang="en" schemeURI="https://spdx.org/licenses/" rightsIdentifierScheme="SPDX" rightsIdentifier="CC-BY-4.0" rightsURI="https://creativecommons.org/licenses/by/4.0/legalcode">Creative Commons Attribution 4.0 International</rights>
+  </rightsList>
+  <fundingReferences>
+    <fundingReference>
+      <funderName>Ministry of Education, Youth and Sports (MEYS)</funderName>
+      <funderIdentifier funderIdentifierType="ROR">https://ror.org/037n8p820</funderIdentifier>
+      <awardNumber>EH23_020/0008525</awardNumber>
+      <awardTitle>Inovativní laserové a scintilační materiály pro moderní aplikace</awardTitle>
+    </fundingReference>
+    <fundingReference>
+      <funderName>Czech Academy of Sciences</funderName>
+      <funderIdentifier funderIdentifierType="ROR">https://ror.org/053avzc18</funderIdentifier>
+      <awardNumber>PAN-24-20</awardNumber>
+      <awardTitle>Sp2 and sp3 hybridized carbon nanostructures for energy storage applications</awardTitle>
+    </fundingReference>
+    <fundingReference>
+      <funderName>Ministry of Education, Youth and Sports (MEYS)</funderName>
+      <funderIdentifier funderIdentifierType="ROR">https://ror.org/037n8p820</funderIdentifier>
+      <awardNumber>LM2023051</awardNumber>
+      <awardTitle>Výzkumná infrastruktura CzechNanoLab</awardTitle>
+    </fundingReference>
+    <fundingReference>
+      <funderName>Czech Academy of Sciences</funderName>
+      <funderIdentifier funderIdentifierType="ROR">https://ror.org/053avzc18</funderIdentifier>
+      <awardNumber>RVO:68378271</awardNumber>
+    </fundingReference>
+  </fundingReferences>
+</resource>

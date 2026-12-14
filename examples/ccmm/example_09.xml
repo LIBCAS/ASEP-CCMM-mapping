@@ -1,0 +1,650 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataset xmlns="https://schema.ccmm.cz/research-data/2.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://schema.ccmm.cz/research-data/2.0 https://model.ccmm.cz/research-data/dataset/schema.xsd">
+   <iri>https://doi.org/10.57680/asep.0640420</iri>
+   <metadata_identification>
+      <qualified_attribution>
+         <attributed_agent>
+            <organization>
+               <iri>https://www.lib.cas.cz/</iri>
+               <name>Knihovna AV ČR, v. v. i.</name>
+            </organization>
+         </attributed_agent>
+         <role>
+            <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Contributor/DataManager</iri>
+            <label xml:lang="cs">Správce dat</label>
+            <label xml:lang="en">Data Manager</label>
+         </role>
+      </qualified_attribution>
+      <date_updated>2026-12-14</date_updated>
+      <conforms_to_standard>
+         <iri>https://schema.ccmm.cz/research-data/2.0.0</iri>
+         <label xml:lang="en">Czech Core Metadata Model for Research Data 2.0.0</label>
+      </conforms_to_standard>
+      <original_repository>
+         <iri>https://asep.lib.cas.cz/</iri>
+         <label xml:lang="en">ASEP Repository</label>
+         <description xml:lang="cs">Datový repozitář ASEP Akademie věd České republiky.</description>
+         <qualified_attribution>
+            <attributed_agent>
+               <organization>
+                  <iri>https://www.lib.cas.cz/</iri>
+                  <name>Knihovna AV ČR, v. v. i.</name>
+               </organization>
+            </attributed_agent>
+            <role>
+               <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Publisher</iri>
+               <label xml:lang="cs">Vydavatel</label>
+               <label xml:lang="en">Publisher</label>
+            </role>
+         </qualified_attribution>
+      </original_repository>
+   </metadata_identification>
+   <identifier>
+      <iri>https://doi.org/10.57680/asep.0640420</iri>
+      <value>10.57680/asep.0640420</value>
+      <scheme>
+         <iri>https://doi.org/</iri>
+         <label xml:lang="und">DOI</label>
+         <notation>DOI</notation>
+      </scheme>
+   </identifier>
+   <identifier>
+      <iri>https://hdl.handle.net/11104/0370840</iri>
+      <value>11104/0370840</value>
+      <scheme>
+         <iri>https://hdl.handle.net/</iri>
+         <label xml:lang="und">Handle</label>
+         <notation>Handle</notation>
+      </scheme>
+   </identifier>
+   <title>Primární metabolomická datová sada pro studium aklimace buku lesního (Fagus sylvatica) napříč gradienty nadmořské výšky, světelných podmínkami v koruně a sezóny</title>
+   <alternate_title>
+      <title xml:lang="en">Primary metabolomics dataset for European beech (Fagus sylvatica) acclimatization across altitude, canopy light, and season</title>
+      <alternate_title_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AlternateTitle/TranslatedTitle</iri>
+         <label xml:lang="cs">Přeložený název</label>
+         <label xml:lang="en">Translated Title</label>
+      </alternate_title_type>
+   </alternate_title>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0002-1655-1400</iri>
+               <value>0000-0002-1655-1400</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/G-9436-2014</iri>
+               <value>https://www.webofscience.com/wos/author/record/G-9436-2014</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.scopus.com/authid/detail.uri?authorId=18438928200</iri>
+               <value>https://www.scopus.com/authid/detail.uri?authorId=18438928200</value>
+               <scheme>
+                  <iri>https://www.scopus.com/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Večeřová, Kristýna</name>
+            <given_name>Kristýna</given_name>
+            <family_name>Večeřová</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01v5hek98</iri>
+                  <value>01v5hek98</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Global Change Research Institute</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0001-7375-1014</iri>
+               <value>0000-0001-7375-1014</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/A-1330-2017</iri>
+               <value>https://www.webofscience.com/wos/author/record/A-1330-2017</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.scopus.com/authid/detail.uri?authorId=51665645100</iri>
+               <value>https://www.scopus.com/authid/detail.uri?authorId=51665645100</value>
+               <scheme>
+                  <iri>https://www.scopus.com/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Pompeiano, Antonio</name>
+            <given_name>Antonio</given_name>
+            <family_name>Pompeiano</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01v5hek98</iri>
+                  <value>01v5hek98</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Global Change Research Institute</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0002-2506-5826</iri>
+               <value>0000-0002-2506-5826</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/G-9681-2014</iri>
+               <value>https://www.webofscience.com/wos/author/record/G-9681-2014</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.scopus.com/authid/detail.uri?authorId=56075686200</iri>
+               <value>https://www.scopus.com/authid/detail.uri?authorId=56075686200</value>
+               <scheme>
+                  <iri>https://www.scopus.com/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Oravec, Michal</name>
+            <given_name>Michal</given_name>
+            <family_name>Oravec</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01v5hek98</iri>
+                  <value>01v5hek98</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Global Change Research Institute</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0002-3582-7900</iri>
+               <value>0000-0002-3582-7900</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/B-4389-2013</iri>
+               <value>https://www.webofscience.com/wos/author/record/B-4389-2013</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.scopus.com/authid/detail.uri?authorId=36752729900</iri>
+               <value>https://www.scopus.com/authid/detail.uri?authorId=36752729900</value>
+               <scheme>
+                  <iri>https://www.scopus.com/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Holub, Petr</name>
+            <given_name>Petr</given_name>
+            <family_name>Holub</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01v5hek98</iri>
+                  <value>01v5hek98</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Global Change Research Institute</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0009-0003-7193-5882</iri>
+               <value>0009-0003-7193-5882</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/H-4220-2014</iri>
+               <value>https://www.webofscience.com/wos/author/record/H-4220-2014</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.scopus.com/authid/detail.uri?authorId=57221554813</iri>
+               <value>https://www.scopus.com/authid/detail.uri?authorId=57221554813</value>
+               <scheme>
+                  <iri>https://www.scopus.com/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Veselá, Barbora</name>
+            <given_name>Barbora</given_name>
+            <family_name>Veselá</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01v5hek98</iri>
+                  <value>01v5hek98</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Global Change Research Institute</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <name>Escandón, M.</name>
+            <given_name>M.</given_name>
+            <family_name>Escandón</family_name>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <name>Valledor, L.</name>
+            <given_name>L.</given_name>
+            <family_name>Valledor</family_name>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0002-6105-0429</iri>
+               <value>0000-0002-6105-0429</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/G-9726-2014</iri>
+               <value>https://www.webofscience.com/wos/author/record/G-9726-2014</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.scopus.com/authid/detail.uri?authorId=55897742400</iri>
+               <value>https://www.scopus.com/authid/detail.uri?authorId=55897742400</value>
+               <scheme>
+                  <iri>https://www.scopus.com/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Klem, Karel</name>
+            <given_name>Karel</given_name>
+            <family_name>Klem</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01v5hek98</iri>
+                  <value>01v5hek98</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Global Change Research Institute</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0002-1716-8876</iri>
+               <value>0000-0002-1716-8876</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/J-7432-2012</iri>
+               <value>https://www.webofscience.com/wos/author/record/J-7432-2012</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.scopus.com/authid/detail.uri?authorId=56007394100</iri>
+               <value>https://www.scopus.com/authid/detail.uri?authorId=56007394100</value>
+               <scheme>
+                  <iri>https://www.scopus.com/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Urban, Otmar</name>
+            <given_name>Otmar</given_name>
+            <family_name>Urban</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01v5hek98</iri>
+                  <value>01v5hek98</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Global Change Research Institute</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <organization>
+            <iri>https://www.lib.cas.cz/</iri>
+            <name>Knihovna AV ČR, v. v. i.</name>
+         </organization>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Publisher</iri>
+         <label xml:lang="cs">Vydavatel</label>
+         <label xml:lang="en">Publisher</label>
+      </role>
+   </qualified_attribution>
+   <publication_year>2025</publication_year>
+   <time_reference>
+      <temporal_representation>
+         <time_instant>
+            <date>2025-10-24</date>
+         </time_instant>
+      </temporal_representation>
+      <date_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/TimeReference/Issued</iri>
+         <label xml:lang="cs">Datum vydání</label>
+         <label xml:lang="en">Date Issued</label>
+      </date_type>
+   </time_reference>
+   <resource_type>
+      <iri>http://purl.org/coar/resource_type/c_ddb1</iri>
+      <label xml:lang="cs">datová sada</label>
+      <label xml:lang="en">dataset</label>
+   </resource_type>
+   <primary_language>
+      <iri>http://publications.europa.eu/resource/authority/language/ENG</iri>
+      <label xml:lang="cs">angličtina</label>
+      <label xml:lang="en">English</label>
+   </primary_language>
+   <access_rights>
+      <iri>http://purl.org/coar/access_right/c_abf2</iri>
+      <label xml:lang="cs">otevřený přístup</label>
+      <label xml:lang="en">open access</label>
+   </access_rights>
+   <subject>
+      <iri>https://vocabs.ccmm.cz/registry/codelist/SubjectCategory/10000/10600</iri>
+      <label xml:lang="cs">Biologie</label>
+      <label xml:lang="en">Biological sciences</label>
+      <classification_code>10600</classification_code>
+      <subject_scheme>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/SubjectCategory/</iri>
+         <label xml:lang="en">Subject Category</label>
+      </subject_scheme>
+   </subject>
+   <keyword xml:lang="und">environmental metabolomics</keyword>
+   <keyword xml:lang="und">Fagus sylvatica</keyword>
+   <keyword xml:lang="und">altitude</keyword>
+   <keyword xml:lang="und">canopy light</keyword>
+   <keyword xml:lang="und">season</keyword>
+   <keyword xml:lang="und">HPLC–HRMS</keyword>
+   <keyword xml:lang="und">KEGG/MassBank/PlantCyc</keyword>
+   <description>
+      <description_text xml:lang="cs">Tato datová sada obsahuje primární metabolomická data listů buku lesního (Fagus sylvatica) pro zhodnocení, jak se tato dřevina dokáže přizpůsobit podmínkám přirozených gradientů prostředí (nadmořská výška, světelné podmínky uvnitř koruny a sezóna) v horských lesích střední Evropy. Datová sada obsahuje kompletní soubor všech detekovaných metabolitů, anotace metabolitů (KEGG, MassBank, PlantCyc) a souhrny metabolických drah KEGG, spolu s metadaty vzorků.  Tato data byla použita k testování samostatných i interaktivních efektů nadmořské výšky, dostupnosti světla a sezóny na zastoupení listových metabolitů a metabolických drah, jak je uvedeno v: K. Večeřová, A. Pompeiano, M. Oravec, P. Holub, B. Veselá, M. Escandón, L. Valledor, K. Klem, O. Urban (2025) Environmental metabolomics reveals acclimatization mechanisms of European beech trees to natural altitudinal, light, and seasonal gradients. Plant Physiology and Biochemistry. DOI: 10.1016/j.plaphy.2025.110678.</description_text>
+      <description_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/DescriptionType/Abstract</iri>
+         <label xml:lang="cs">Abstrakt</label>
+         <label xml:lang="en">Abstract</label>
+      </description_type>
+   </description>
+   <description>
+      <description_text xml:lang="en">This dataset contains the primary leaf metabolomics data to evaluate how European beech acclimatizes to natural environmental gradients of altitude, within-canopy light, and season in Central European mountain forests. It contains complete dataset of all detected metabolites, metabolite annotations (KEGG, MassBank, PlantCyc), and KEGG pathway summaries, together with sample metadata.  These data were used to test the individual and interactive effects of altitude, light availability, and season on beech leaf metabolite abundances and pathway-level patterns, as reported in: K. Večeřová, A. Pompeiano, M. Oravec, P. Holub, B. Veselá, M. Escandón, L. Valledor, K. Klem, O. Urban (2025) Environmental metabolomics reveals acclimatization mechanisms of European beech trees to natural altitudinal, light, and seasonal gradients. Plant Physiology and Biochemistry (DOI: 10.1016/j.plaphy.2025.110678).</description_text>
+      <description_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/DescriptionType/Abstract</iri>
+         <label xml:lang="cs">Abstrakt</label>
+         <label xml:lang="en">Abstract</label>
+      </description_type>
+   </description>
+   <description>
+      <description_text xml:lang="cs">Původní DataCite publicationYear: 2026. V CCMM je použit rok z DataCite data Issued: 2025-10-24.</description_text>
+      <description_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/DescriptionType/TechnicalInfo</iri>
+         <label xml:lang="cs">Technická informace</label>
+         <label xml:lang="en">Technical Info</label>
+      </description_type>
+   </description>
+   <funding_reference>
+      <local_identifier>GA23-07583S</local_identifier>
+      <award_title>Vztah mezi transpirací a koloběhem vápníku. Co odpovídá za co?</award_title>
+      <funder>
+         <organization>
+            <identifier>
+               <iri>https://ror.org/01pv73b02</iri>
+               <value>01pv73b02</value>
+               <scheme>
+                  <iri>https://ror.org/</iri>
+                  <label xml:lang="und">ROR</label>
+                  <notation>ROR</notation>
+               </scheme>
+            </identifier>
+            <name>Czech Science Foundation (CSF)</name>
+         </organization>
+      </funder>
+   </funding_reference>
+   <funding_reference>
+      <local_identifier>EH22_008/0004635</local_identifier>
+      <award_title>AdAgriF - Pokročilé metody redukce emisí a sekvestrace skleníkových plynů v zemědělské a lesní krajině pro mitigaci změny klimatu</award_title>
+      <funder>
+         <organization>
+            <identifier>
+               <iri>https://ror.org/037n8p820</iri>
+               <value>037n8p820</value>
+               <scheme>
+                  <iri>https://ror.org/</iri>
+                  <label xml:lang="und">ROR</label>
+                  <notation>ROR</notation>
+               </scheme>
+            </identifier>
+            <name>Ministry of Education, Youth and Sports (MEYS)</name>
+         </organization>
+      </funder>
+   </funding_reference>
+   <funding_reference>
+      <local_identifier>RVO:86652079</local_identifier>
+      <funder>
+         <organization>
+            <identifier>
+               <iri>https://ror.org/053avzc18</iri>
+               <value>053avzc18</value>
+               <scheme>
+                  <iri>https://ror.org/</iri>
+                  <label xml:lang="und">ROR</label>
+                  <notation>ROR</notation>
+               </scheme>
+            </identifier>
+            <name>Czech Academy of Sciences</name>
+         </organization>
+      </funder>
+   </funding_reference>
+   <funding_reference>
+      <local_identifier>CzeCOS IV - 90248</local_identifier>
+      <award_title>CzeCOS IV</award_title>
+      <funder>
+         <organization>
+            <identifier>
+               <iri>https://ror.org/037n8p820</iri>
+               <value>037n8p820</value>
+               <scheme>
+                  <iri>https://ror.org/</iri>
+                  <label xml:lang="und">ROR</label>
+                  <notation>ROR</notation>
+               </scheme>
+            </identifier>
+            <name>Ministry of Education, Youth and Sports (MEYS)</name>
+         </organization>
+      </funder>
+   </funding_reference>
+   <distribution>
+      <distribution_downloadable_file>
+         <title>ASEP_Fagus-metabolomics_dataset.xlsx</title>
+         <access_url>https://hdl.handle.net/11104/0370840</access_url>
+         <download_url>
+            <iri>https://asep.lib.cas.cz/arl-cav/cs/csg/?repo=crepo1&amp;key=38606665688</iri>
+         </download_url>
+         <format>
+            <iri>http://publications.europa.eu/resource/authority/file-type/XLSX</iri>
+            <label xml:lang="und">XLSX</label>
+         </format>
+         <media_type>
+            <iri>https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet</iri>
+            <label xml:lang="und">application/vnd.openxmlformats-officedocument.spreadsheetml.sheet</label>
+         </media_type>
+         <byte_size>6638156</byte_size>
+         <rights>
+            <iri>http://purl.org/coar/access_right/c_abf2</iri>
+            <label xml:lang="cs">otevřený přístup</label>
+            <label xml:lang="en">open access</label>
+         </rights>
+         <licence>
+            <iri>https://creativecommons.org/licenses/by/4.0/legalcode</iri>
+            <title xml:lang="en">Creative Commons Attribution 4.0 International</title>
+         </licence>
+      </distribution_downloadable_file>
+   </distribution>
+</dataset>

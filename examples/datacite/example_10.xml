@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resource xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://datacite.org/schema/kernel-4e" xsi:schemaLocation="http://datacite.org/schema/kernel-4 http://schema.datacite.org/meta/kernel-4/metadata.xsd">
+  <identifier identifierType="DOI">10.57680/asep.0644418</identifier>
+  <creators>
+    <creator>
+      <creatorName nameType="Personal">Slavíková, Marcela</creatorName>
+      <givenName>Marcela</givenName>
+      <familyName>Slavíková</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0003-4134-8196</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/FXH-7813-2022</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.scopus.com/authid/detail.uri?authorId=57991459000</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01hyg6578" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Philosophy</affiliation>
+    </creator>
+  </creators>
+  <titles>
+    <title xml:lang="en">List of databases used in the project GA25-15794S &quot;Europa Humanistica III. Sigismundus Gelenius (1497–1554) and His Editions and Translations of Ancient Classics&quot;</title>
+  </titles>
+  <publisher>ASEP Repository</publisher>
+  <publicationYear>2026</publicationYear>
+  <resourceType resourceTypeGeneral="Dataset">Dataset</resourceType>
+  <subjects>
+    <subject valueURI="">Sigismundus Gelenius</subject>
+    <subject valueURI="">bibliography</subject>
+    <subject valueURI="">archives</subject>
+    <subject valueURI="">translation</subject>
+    <subject valueURI="">ancient Greek</subject>
+    <subject valueURI="">Latin</subject>
+    <subject subjectScheme="Fields of Science and Technology (FOS)" schemeURI="http://www.oecd.org/science/inno/38235147.pdf" valueURI="">FOS: History and Archaeology</subject>
+  </subjects>
+  <dates>
+    <date dateType="Issued">2026-01-13</date>
+  </dates>
+  <language>en</language>
+  <alternateIdentifiers>
+    <alternateIdentifier alternateIdentifierType="Handle">https://hdl.handle.net/11104/0374340</alternateIdentifier>
+  </alternateIdentifiers>
+  <descriptions>
+    <description xml:lang="en" descriptionType="Abstract">At the first stage of research into Sigismundus Gelenius’ editions and translations the research team of the project Europa Humanistica III. Sigismundus Gelenius (1497–1554): His Editions and Translations of Ancient Classics used various European and Czech databases. These databases enabled the team to collect both contemporary and posthumous editions and translations of ancient Greek and Latin classics by Gelenius, and it turned out that he also made several editions of early modern authors.</description>
+  </descriptions>
+  <sizes>
+    <size>97.6 KB</size>
+  </sizes>
+  <rightsList>
+    <rights xml:lang="en" schemeURI="https://spdx.org/licenses/" rightsIdentifierScheme="SPDX" rightsIdentifier="CC-BY-4.0" rightsURI="https://creativecommons.org/licenses/by/4.0/legalcode">Creative Commons Attribution 4.0 International</rights>
+  </rightsList>
+  <fundingReferences>
+    <fundingReference>
+      <funderName>Czech Science Foundation (CSF)</funderName>
+      <funderIdentifier funderIdentifierType="ROR">https://ror.org/01pv73b02</funderIdentifier>
+      <awardNumber>GA25-15794S</awardNumber>
+      <awardTitle>Europa Humanistica III. Zikmund Hrubý z Jelení (1497–1554) a jeho edice a překlady antické literatury</awardTitle>
+    </fundingReference>
+    <fundingReference>
+      <funderName>Czech Academy of Sciences</funderName>
+      <funderIdentifier funderIdentifierType="ROR">https://ror.org/053avzc18</funderIdentifier>
+      <awardNumber>RVO:67985955</awardNumber>
+    </fundingReference>
+  </fundingReferences>
+</resource>

@@ -1,0 +1,1384 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataset xmlns="https://schema.ccmm.cz/research-data/2.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://schema.ccmm.cz/research-data/2.0 https://model.ccmm.cz/research-data/dataset/schema.xsd">
+   <iri>https://doi.org/10.57680/asep.0656216</iri>
+   <metadata_identification>
+      <qualified_attribution>
+         <attributed_agent>
+            <organization>
+               <iri>https://www.lib.cas.cz/</iri>
+               <name>Knihovna AV ČR, v. v. i.</name>
+            </organization>
+         </attributed_agent>
+         <role>
+            <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Contributor/DataManager</iri>
+            <label xml:lang="cs">Správce dat</label>
+            <label xml:lang="en">Data Manager</label>
+         </role>
+      </qualified_attribution>
+      <date_updated>2026-12-14</date_updated>
+      <conforms_to_standard>
+         <iri>https://schema.ccmm.cz/research-data/2.0.0</iri>
+         <label xml:lang="en">Czech Core Metadata Model for Research Data 2.0.0</label>
+      </conforms_to_standard>
+      <original_repository>
+         <iri>https://asep.lib.cas.cz/</iri>
+         <label xml:lang="en">ASEP Repository</label>
+         <description xml:lang="cs">Datový repozitář ASEP Akademie věd České republiky.</description>
+         <qualified_attribution>
+            <attributed_agent>
+               <organization>
+                  <iri>https://www.lib.cas.cz/</iri>
+                  <name>Knihovna AV ČR, v. v. i.</name>
+               </organization>
+            </attributed_agent>
+            <role>
+               <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Publisher</iri>
+               <label xml:lang="cs">Vydavatel</label>
+               <label xml:lang="en">Publisher</label>
+            </role>
+         </qualified_attribution>
+      </original_repository>
+   </metadata_identification>
+   <identifier>
+      <iri>https://doi.org/10.57680/asep.0656216</iri>
+      <value>10.57680/asep.0656216</value>
+      <scheme>
+         <iri>https://doi.org/</iri>
+         <label xml:lang="und">DOI</label>
+         <notation>DOI</notation>
+      </scheme>
+   </identifier>
+   <identifier>
+      <iri>https://hdl.handle.net/11104/0383705</iri>
+      <value>11104/0383705</value>
+      <scheme>
+         <iri>https://hdl.handle.net/</iri>
+         <label xml:lang="und">Handle</label>
+         <notation>Handle</notation>
+      </scheme>
+   </identifier>
+   <version>7</version>
+   <title>Česká literární bibliografie</title>
+   <alternate_title>
+      <title xml:lang="en">Czech Literary Bibliography</title>
+      <alternate_title_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AlternateTitle/TranslatedTitle</iri>
+         <label xml:lang="cs">Přeložený název</label>
+         <label xml:lang="en">Translated Title</label>
+      </alternate_title_type>
+   </alternate_title>
+   <alternate_title>
+      <title xml:lang="und">Česká literární bibliografie – říjen 2026</title>
+      <alternate_title_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AlternateTitle/AlternativeTitle</iri>
+         <label xml:lang="cs">Alternativní název</label>
+         <label xml:lang="en">Alternative Title</label>
+      </alternate_title_type>
+   </alternate_title>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0009-0004-6681-8953</iri>
+               <value>0009-0004-6681-8953</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/HSG-9997-2023</iri>
+               <value>https://www.webofscience.com/wos/author/record/HSG-9997-2023</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Cebe, Renáta</name>
+            <given_name>Renáta</given_name>
+            <family_name>Cebe</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01vr20t27</iri>
+                  <value>01vr20t27</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Czech Literature</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0009-0006-6389-0284</iri>
+               <value>0009-0006-6389-0284</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/HSG-1712-2023</iri>
+               <value>https://www.webofscience.com/wos/author/record/HSG-1712-2023</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Dlabajová, Nikola</name>
+            <given_name>Nikola</given_name>
+            <family_name>Dlabajová</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01vr20t27</iri>
+                  <value>01vr20t27</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Czech Literature</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0002-7494-902X</iri>
+               <value>0000-0002-7494-902X</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/H-6901-2014</iri>
+               <value>https://www.webofscience.com/wos/author/record/H-6901-2014</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.scopus.com/authid/detail.uri?authorId=55634989600</iri>
+               <value>https://www.scopus.com/authid/detail.uri?authorId=55634989600</value>
+               <scheme>
+                  <iri>https://www.scopus.com/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Flanderka, Jakub</name>
+            <given_name>Jakub</given_name>
+            <family_name>Flanderka</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01vr20t27</iri>
+                  <value>01vr20t27</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Czech Literature</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0009-0008-4532-1082</iri>
+               <value>0009-0008-4532-1082</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/L-4606-2016</iri>
+               <value>https://www.webofscience.com/wos/author/record/L-4606-2016</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Fottová, Magdaléna</name>
+            <given_name>Magdaléna</given_name>
+            <family_name>Fottová</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01vr20t27</iri>
+                  <value>01vr20t27</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Czech Literature</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0002-5191-4668</iri>
+               <value>0000-0002-5191-4668</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/E-9553-2018</iri>
+               <value>https://www.webofscience.com/wos/author/record/E-9553-2018</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Gnot, Anna</name>
+            <given_name>Anna</given_name>
+            <family_name>Gnot</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01vr20t27</iri>
+                  <value>01vr20t27</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Czech Literature</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0009-0006-7810-782X</iri>
+               <value>0009-0006-7810-782X</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/AAO-4464-2020</iri>
+               <value>https://www.webofscience.com/wos/author/record/AAO-4464-2020</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Halabrínová, Lucie</name>
+            <given_name>Lucie</given_name>
+            <family_name>Halabrínová</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01vr20t27</iri>
+                  <value>01vr20t27</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Czech Literature</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0002-7945-873X</iri>
+               <value>0000-0002-7945-873X</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/H-6909-2014</iri>
+               <value>https://www.webofscience.com/wos/author/record/H-6909-2014</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.scopus.com/authid/detail.uri?authorId=57194168012</iri>
+               <value>https://www.scopus.com/authid/detail.uri?authorId=57194168012</value>
+               <scheme>
+                  <iri>https://www.scopus.com/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Řadová Holanová, Markéta</name>
+            <given_name>Markéta</given_name>
+            <family_name>Řadová Holanová</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01vr20t27</iri>
+                  <value>01vr20t27</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Czech Literature</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0002-9553-5993</iri>
+               <value>0000-0002-9553-5993</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/H-6854-2014</iri>
+               <value>https://www.webofscience.com/wos/author/record/H-6854-2014</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.scopus.com/authid/detail.uri?authorId=36114341800</iri>
+               <value>https://www.scopus.com/authid/detail.uri?authorId=36114341800</value>
+               <scheme>
+                  <iri>https://www.scopus.com/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Malínek, Vojtěch</name>
+            <given_name>Vojtěch</given_name>
+            <family_name>Malínek</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01vr20t27</iri>
+                  <value>01vr20t27</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Czech Literature</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0002-0787-6780</iri>
+               <value>0000-0002-0787-6780</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/HSG-2142-2023</iri>
+               <value>https://www.webofscience.com/wos/author/record/HSG-2142-2023</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Maršíková, Lucie</name>
+            <given_name>Lucie</given_name>
+            <family_name>Maršíková</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01vr20t27</iri>
+                  <value>01vr20t27</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Czech Literature</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0002-8554-5231</iri>
+               <value>0000-0002-8554-5231</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/AAP-4398-2020</iri>
+               <value>https://www.webofscience.com/wos/author/record/AAP-4398-2020</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Melichar, Dominik</name>
+            <given_name>Dominik</given_name>
+            <family_name>Melichar</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01vr20t27</iri>
+                  <value>01vr20t27</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Czech Literature</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0002-2495-5480</iri>
+               <value>0000-0002-2495-5480</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/H-6855-2014</iri>
+               <value>https://www.webofscience.com/wos/author/record/H-6855-2014</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Mikešová, Iveta</name>
+            <given_name>Iveta</given_name>
+            <family_name>Mikešová</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01vr20t27</iri>
+                  <value>01vr20t27</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Czech Literature</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0001-7021-1389</iri>
+               <value>0000-0001-7021-1389</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/AAO-7376-2020</iri>
+               <value>https://www.webofscience.com/wos/author/record/AAO-7376-2020</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Nevyhoštěný, Pavel</name>
+            <given_name>Pavel</given_name>
+            <family_name>Nevyhoštěný</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01vr20t27</iri>
+                  <value>01vr20t27</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Czech Literature</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0003-2690-7172</iri>
+               <value>0000-0003-2690-7172</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/L-5379-2016</iri>
+               <value>https://www.webofscience.com/wos/author/record/L-5379-2016</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.scopus.com/authid/detail.uri?authorId=57193534123</iri>
+               <value>https://www.scopus.com/authid/detail.uri?authorId=57193534123</value>
+               <scheme>
+                  <iri>https://www.scopus.com/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Romanová, Gabriela</name>
+            <given_name>Gabriela</given_name>
+            <family_name>Romanová</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01vr20t27</iri>
+                  <value>01vr20t27</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Czech Literature</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0001-8935-4638</iri>
+               <value>0000-0001-8935-4638</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/H-6946-2014</iri>
+               <value>https://www.webofscience.com/wos/author/record/H-6946-2014</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Řehák, Daniel</name>
+            <given_name>Daniel</given_name>
+            <family_name>Řehák</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01vr20t27</iri>
+                  <value>01vr20t27</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Czech Literature</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/NLN-6910-2025</iri>
+               <value>https://www.webofscience.com/wos/author/record/NLN-6910-2025</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Sieberová, Jana</name>
+            <given_name>Jana</given_name>
+            <family_name>Sieberová</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01vr20t27</iri>
+                  <value>01vr20t27</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Czech Literature</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0002-1267-7807</iri>
+               <value>0000-0002-1267-7807</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/P-7185-2015</iri>
+               <value>https://www.webofscience.com/wos/author/record/P-7185-2015</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Sládková, Lenka</name>
+            <given_name>Lenka</given_name>
+            <family_name>Sládková</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01vr20t27</iri>
+                  <value>01vr20t27</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Czech Literature</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0003-2122-9122</iri>
+               <value>0000-0003-2122-9122</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/JFA-4449-2023</iri>
+               <value>https://www.webofscience.com/wos/author/record/JFA-4449-2023</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.scopus.com/authid/detail.uri?authorId=57213161497</iri>
+               <value>https://www.scopus.com/authid/detail.uri?authorId=57213161497</value>
+               <scheme>
+                  <iri>https://www.scopus.com/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Sladovníková, Šárka</name>
+            <given_name>Šárka</given_name>
+            <family_name>Sladovníková</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01vr20t27</iri>
+                  <value>01vr20t27</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Czech Literature</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0002-9063-0350</iri>
+               <value>0000-0002-9063-0350</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/Y-8787-2019</iri>
+               <value>https://www.webofscience.com/wos/author/record/Y-8787-2019</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Slavíková, Tereza</name>
+            <given_name>Tereza</given_name>
+            <family_name>Slavíková</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01vr20t27</iri>
+                  <value>01vr20t27</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Czech Literature</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0009-0008-0451-8321</iri>
+               <value>0009-0008-0451-8321</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/NKP-2888-2025</iri>
+               <value>https://www.webofscience.com/wos/author/record/NKP-2888-2025</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Šimáček, Daniel</name>
+            <given_name>Daniel</given_name>
+            <family_name>Šimáček</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01vr20t27</iri>
+                  <value>01vr20t27</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Czech Literature</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0002-8400-6893</iri>
+               <value>0000-0002-8400-6893</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/AAB-8410-2020</iri>
+               <value>https://www.webofscience.com/wos/author/record/AAB-8410-2020</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Škubalová, Marta</name>
+            <given_name>Marta</given_name>
+            <family_name>Škubalová</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01vr20t27</iri>
+                  <value>01vr20t27</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Czech Literature</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0001-7784-4197</iri>
+               <value>0000-0001-7784-4197</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/H-6955-2014</iri>
+               <value>https://www.webofscience.com/wos/author/record/H-6955-2014</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Trnková, Vendula</name>
+            <given_name>Vendula</given_name>
+            <family_name>Trnková</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01vr20t27</iri>
+                  <value>01vr20t27</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Czech Literature</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0009-0002-4517-6096</iri>
+               <value>0009-0002-4517-6096</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/AAO-2575-2020</iri>
+               <value>https://www.webofscience.com/wos/author/record/AAO-2575-2020</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Vargová, Jana</name>
+            <given_name>Jana</given_name>
+            <family_name>Vargová</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01vr20t27</iri>
+                  <value>01vr20t27</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Czech Literature</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0002-9364-0685</iri>
+               <value>0000-0002-9364-0685</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/AAD-5497-2019</iri>
+               <value>https://www.webofscience.com/wos/author/record/AAD-5497-2019</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Vimr, Ondřej</name>
+            <given_name>Ondřej</given_name>
+            <family_name>Vimr</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01vr20t27</iri>
+                  <value>01vr20t27</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Czech Literature</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0001-9068-0457</iri>
+               <value>0000-0001-9068-0457</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/HRA-1328-2023</iri>
+               <value>https://www.webofscience.com/wos/author/record/HRA-1328-2023</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Zajíčková, Kateřina</name>
+            <given_name>Kateřina</given_name>
+            <family_name>Zajíčková</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01vr20t27</iri>
+                  <value>01vr20t27</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Czech Literature</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <organization>
+            <iri>https://www.lib.cas.cz/</iri>
+            <name>Knihovna AV ČR, v. v. i.</name>
+         </organization>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Publisher</iri>
+         <label xml:lang="cs">Vydavatel</label>
+         <label xml:lang="en">Publisher</label>
+      </role>
+   </qualified_attribution>
+   <publication_year>2026</publication_year>
+   <time_reference>
+      <temporal_representation>
+         <time_instant>
+            <date>2026-11-30</date>
+         </time_instant>
+      </temporal_representation>
+      <date_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/TimeReference/Issued</iri>
+         <label xml:lang="cs">Datum vydání</label>
+         <label xml:lang="en">Date Issued</label>
+      </date_type>
+   </time_reference>
+   <resource_type>
+      <iri>http://purl.org/coar/resource_type/c_ddb1</iri>
+      <label xml:lang="cs">datová sada</label>
+      <label xml:lang="en">dataset</label>
+   </resource_type>
+   <primary_language>
+      <iri>http://publications.europa.eu/resource/authority/language/CES</iri>
+      <label xml:lang="cs">čeština</label>
+      <label xml:lang="en">Czech</label>
+   </primary_language>
+   <access_rights>
+      <iri>http://purl.org/coar/access_right/c_abf2</iri>
+      <label xml:lang="cs">otevřený přístup</label>
+      <label xml:lang="en">open access</label>
+   </access_rights>
+   <subject>
+      <iri>https://vocabs.ccmm.cz/registry/codelist/SubjectCategory/60000/60200</iri>
+      <label xml:lang="cs">Jazyky a literatura</label>
+      <label xml:lang="en">Languages and literature</label>
+      <classification_code>60200</classification_code>
+      <subject_scheme>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/SubjectCategory/</iri>
+         <label xml:lang="en">Subject Category</label>
+      </subject_scheme>
+   </subject>
+   <keyword xml:lang="und">bibliographical databases</keyword>
+   <keyword xml:lang="und">Czech literature</keyword>
+   <keyword xml:lang="und">literary science</keyword>
+   <keyword xml:lang="und">bibliographic dataset CLB</keyword>
+   <description>
+      <description_text xml:lang="cs">Dataset obsahuje soubor dat těchto bibliografických databází, které jsou zpracovávány a zpřístupňovány při ČLB: Retrospektivní bibliografie české literatury 1770–1945, ALKARO – Almanachy, kalendáře, ročenky v českých zemích 1801–1945, Současná bibliografie (od roku 1945), Bibliografie českého literárního internetu, Bibliografie českého literárního samizdatu, Bibliografie českého literárního exilu (1948–1989), Český literární exil 1948–1989, Česká literatura v překladu, Bohemistické konsorcium.</description_text>
+      <description_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/DescriptionType/Abstract</iri>
+         <label xml:lang="cs">Abstrakt</label>
+         <label xml:lang="en">Abstract</label>
+      </description_type>
+   </description>
+   <description>
+      <description_text xml:lang="en">The dataset contains data from the following bibliographic databases, which are processed and made available by the CLB: Retrospective Bibliography of Czech Literature 1770-1945, ALKARO - Almanacs, Calendars and Yearbooks in the Czech Lands 1801-1945, Current Bibliography (since 1945), Czech Literary Web Bibliography, Czech Literary Samizdat Bibliography, Czech Literature of Exile Bibliography (1948-1989), Czech Literary Exile 1948–1989, Czech Literature in Translation and Czech Literary Studies Consortium.</description_text>
+      <description_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/DescriptionType/Abstract</iri>
+         <label xml:lang="cs">Abstrakt</label>
+         <label xml:lang="en">Abstract</label>
+      </description_type>
+   </description>
+   <location>
+      <label xml:lang="und">CZ, Praha</label>
+      <relation_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/LocationRelation/Other</iri>
+         <label xml:lang="cs">Jiné</label>
+         <label xml:lang="en">Other</label>
+      </relation_type>
+   </location>
+   <funding_reference>
+      <local_identifier>LM2023043</local_identifier>
+      <award_title>Česká literární bibliografie</award_title>
+      <funder>
+         <organization>
+            <identifier>
+               <iri>https://ror.org/037n8p820</iri>
+               <value>037n8p820</value>
+               <scheme>
+                  <iri>https://ror.org/</iri>
+                  <label xml:lang="und">ROR</label>
+                  <notation>ROR</notation>
+               </scheme>
+            </identifier>
+            <name>Ministry of Education, Youth and Sports (MEYS)</name>
+         </organization>
+      </funder>
+   </funding_reference>
+   <funding_reference>
+      <local_identifier>RVO:68378068</local_identifier>
+      <funder>
+         <organization>
+            <identifier>
+               <iri>https://ror.org/053avzc18</iri>
+               <value>053avzc18</value>
+               <scheme>
+                  <iri>https://ror.org/</iri>
+                  <label xml:lang="und">ROR</label>
+                  <notation>ROR</notation>
+               </scheme>
+            </identifier>
+            <name>Czech Academy of Sciences</name>
+         </organization>
+      </funder>
+   </funding_reference>
+   <related_resource>
+      <identifier>
+         <iri>https://doi.org/10.57680/asep.0649071</iri>
+         <value>10.57680/asep.0649071</value>
+         <scheme>
+            <iri>https://doi.org/</iri>
+            <label xml:lang="und">DOI</label>
+            <notation>DOI</notation>
+         </scheme>
+      </identifier>
+      <resource_url>https://doi.org/10.57680/asep.0649071</resource_url>
+      <resource_relation_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/RelationType/IsNewVersionOf</iri>
+         <label xml:lang="cs">je novou verzí (čeho)</label>
+         <label xml:lang="en">is new version of</label>
+      </resource_relation_type>
+   </related_resource>
+   <distribution>
+      <distribution_downloadable_file>
+         <title>readme_en.txt</title>
+         <access_url>https://hdl.handle.net/11104/0383705</access_url>
+         <download_url>
+            <iri>https://asep.lib.cas.cz/arl-cav/cs/csg/?repo=crepo1&amp;key=87943317177</iri>
+         </download_url>
+         <format>
+            <iri>http://publications.europa.eu/resource/authority/file-type/TXT</iri>
+            <label xml:lang="und">TXT</label>
+         </format>
+         <media_type>
+            <iri>https://www.iana.org/assignments/media-types/text/plain</iri>
+            <label xml:lang="und">text/plain</label>
+         </media_type>
+         <byte_size>1597</byte_size>
+         <rights>
+            <iri>http://purl.org/coar/access_right/c_abf2</iri>
+            <label xml:lang="cs">otevřený přístup</label>
+            <label xml:lang="en">open access</label>
+         </rights>
+         <licence>
+            <iri>https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode</iri>
+            <title xml:lang="en">Creative Commons Attribution Non Commercial Share Alike 4.0 International</title>
+         </licence>
+      </distribution_downloadable_file>
+   </distribution>
+   <distribution>
+      <distribution_downloadable_file>
+         <title>readme_cz.txt</title>
+         <access_url>https://hdl.handle.net/11104/0383705</access_url>
+         <download_url>
+            <iri>https://asep.lib.cas.cz/arl-cav/cs/csg/?repo=crepo1&amp;key=11205301196</iri>
+         </download_url>
+         <format>
+            <iri>http://publications.europa.eu/resource/authority/file-type/TXT</iri>
+            <label xml:lang="und">TXT</label>
+         </format>
+         <media_type>
+            <iri>https://www.iana.org/assignments/media-types/text/plain</iri>
+            <label xml:lang="und">text/plain</label>
+         </media_type>
+         <byte_size>1659</byte_size>
+         <rights>
+            <iri>http://purl.org/coar/access_right/c_abf2</iri>
+            <label xml:lang="cs">otevřený přístup</label>
+            <label xml:lang="en">open access</label>
+         </rights>
+         <licence>
+            <iri>https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode</iri>
+            <title xml:lang="en">Creative Commons Attribution Non Commercial Share Alike 4.0 International</title>
+         </licence>
+      </distribution_downloadable_file>
+   </distribution>
+   <distribution>
+      <distribution_downloadable_file>
+         <title>00_clb_all_v7.zip</title>
+         <access_url>https://hdl.handle.net/11104/0383705</access_url>
+         <download_url>
+            <iri>https://asep.lib.cas.cz/arl-cav/cs/csg/?repo=crepo1&amp;key=80159701215</iri>
+         </download_url>
+         <format>
+            <iri>http://publications.europa.eu/resource/authority/file-type/ZIP</iri>
+            <label xml:lang="und">ZIP</label>
+         </format>
+         <media_type>
+            <iri>https://www.iana.org/assignments/media-types/application/zip</iri>
+            <label xml:lang="und">application/zip</label>
+         </media_type>
+         <byte_size>529048602</byte_size>
+         <rights>
+            <iri>http://purl.org/coar/access_right/c_abf2</iri>
+            <label xml:lang="cs">otevřený přístup</label>
+            <label xml:lang="en">open access</label>
+         </rights>
+         <licence>
+            <iri>https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode</iri>
+            <title xml:lang="en">Creative Commons Attribution Non Commercial Share Alike 4.0 International</title>
+         </licence>
+      </distribution_downloadable_file>
+   </distribution>
+</dataset>

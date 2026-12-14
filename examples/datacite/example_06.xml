@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resource xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://datacite.org/schema/kernel-4e" xsi:schemaLocation="http://datacite.org/schema/kernel-4 http://schema.datacite.org/meta/kernel-4/metadata.xsd">
+  <identifier identifierType="DOI">10.57680/asep.0654410</identifier>
+  <creators>
+    <creator>
+      <creatorName nameType="Personal">Barcza, Zoltan</creatorName>
+      <givenName>Zoltan</givenName>
+      <familyName>Barcza</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0002-1278-0636</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/G-3880-2014</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.scopus.com/authid/detail.uri?authorId=6508134227</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01v5hek98" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Global Change Research Institute</affiliation>
+    </creator>
+  </creators>
+  <titles>
+    <title xml:lang="en">Data. Country-scale forest carbon modeling to support national greenhouse gas inventories in Croatia and Slovakia</title>
+  </titles>
+  <publisher>ASEP Repository</publisher>
+  <publicationYear>2026</publicationYear>
+  <resourceType resourceTypeGeneral="Dataset">Dataset</resourceType>
+  <subjects>
+    <subject valueURI="">Carbon cycle</subject>
+    <subject valueURI="">Forestry Management</subject>
+    <subject valueURI="">Model plants</subject>
+    <subject valueURI="">Forest Ecology</subject>
+    <subject valueURI="">Ecological Modelling</subject>
+    <subject subjectScheme="Fields of Science and Technology (FOS)" schemeURI="http://www.oecd.org/science/inno/38235147.pdf" valueURI="">FOS: Agriculture, Forestry, and Fisheries</subject>
+  </subjects>
+  <dates>
+    <date dateType="Issued">2026-10-26</date>
+  </dates>
+  <language>en</language>
+  <alternateIdentifiers>
+    <alternateIdentifier alternateIdentifierType="Handle">https://hdl.handle.net/11104/0382381</alternateIdentifier>
+  </alternateIdentifiers>
+  <relatedIdentifiers>
+    <relatedIdentifier relatedIdentifierType="URL" relationType="IsDocumentedBy">https://hdl.handle.net/11104/0382549</relatedIdentifier>
+  </relatedIdentifiers>
+  <descriptions>
+    <description xml:lang="en" descriptionType="Abstract">This file contains simulated growing stock data derived from aboveground wood carbon stock using four variants of conversion factors. The dataset provides alternative growing stock estimates for the same underlying carbon stock data, allowing comparison of how the choice of conversion factors affects the resulting estimates.</description>
+  </descriptions>
+  <sizes>
+    <size>106 KB</size>
+  </sizes>
+  <rightsList>
+    <rights xml:lang="en" schemeURI="https://spdx.org/licenses/" rightsIdentifierScheme="SPDX" rightsIdentifier="CC-BY-4.0" rightsURI="https://creativecommons.org/licenses/by/4.0/legalcode">Creative Commons Attribution 4.0 International</rights>
+  </rightsList>
+  <fundingReferences>
+    <fundingReference>
+      <funderName>Ministry of Education, Youth and Sports (MEYS)</funderName>
+      <funderIdentifier funderIdentifierType="ROR">https://ror.org/037n8p820</funderIdentifier>
+      <awardNumber>EH22_008/0004635</awardNumber>
+      <awardTitle>AdAgriF - Pokročilé metody redukce emisí a sekvestrace skleníkových plynů v zemědělské a lesní krajině pro mitigaci změny klimatu</awardTitle>
+    </fundingReference>
+    <fundingReference>
+      <funderName>Czech Academy of Sciences</funderName>
+      <funderIdentifier funderIdentifierType="ROR">https://ror.org/053avzc18</funderIdentifier>
+      <awardNumber>RVO:86652079</awardNumber>
+    </fundingReference>
+  </fundingReferences>
+</resource>

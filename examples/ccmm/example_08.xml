@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataset xmlns="https://schema.ccmm.cz/research-data/2.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://schema.ccmm.cz/research-data/2.0 https://model.ccmm.cz/research-data/dataset/schema.xsd">
+   <iri>https://doi.org/10.57680/asep.0640924</iri>
+   <metadata_identification>
+      <qualified_attribution>
+         <attributed_agent>
+            <organization>
+               <iri>https://www.lib.cas.cz/</iri>
+               <name>Knihovna AV ČR, v. v. i.</name>
+            </organization>
+         </attributed_agent>
+         <role>
+            <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Contributor/DataManager</iri>
+            <label xml:lang="cs">Správce dat</label>
+            <label xml:lang="en">Data Manager</label>
+         </role>
+      </qualified_attribution>
+      <date_updated>2026-12-14</date_updated>
+      <conforms_to_standard>
+         <iri>https://schema.ccmm.cz/research-data/2.0.0</iri>
+         <label xml:lang="en">Czech Core Metadata Model for Research Data 2.0.0</label>
+      </conforms_to_standard>
+      <original_repository>
+         <iri>https://asep.lib.cas.cz/</iri>
+         <label xml:lang="en">ASEP Repository</label>
+         <description xml:lang="cs">Datový repozitář ASEP Akademie věd České republiky.</description>
+         <qualified_attribution>
+            <attributed_agent>
+               <organization>
+                  <iri>https://www.lib.cas.cz/</iri>
+                  <name>Knihovna AV ČR, v. v. i.</name>
+               </organization>
+            </attributed_agent>
+            <role>
+               <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Publisher</iri>
+               <label xml:lang="cs">Vydavatel</label>
+               <label xml:lang="en">Publisher</label>
+            </role>
+         </qualified_attribution>
+      </original_repository>
+   </metadata_identification>
+   <identifier>
+      <iri>https://doi.org/10.57680/asep.0640924</iri>
+      <value>10.57680/asep.0640924</value>
+      <scheme>
+         <iri>https://doi.org/</iri>
+         <label xml:lang="und">DOI</label>
+         <notation>DOI</notation>
+      </scheme>
+   </identifier>
+   <identifier>
+      <iri>https://hdl.handle.net/11104/0371181</iri>
+      <value>11104/0371181</value>
+      <scheme>
+         <iri>https://hdl.handle.net/</iri>
+         <label xml:lang="und">Handle</label>
+         <notation>Handle</notation>
+      </scheme>
+   </identifier>
+   <version>2</version>
+   <title>Anotovaná bibliografie. Interdisciplinární výzkum socioprostorových nerovností v urbánním kontextu</title>
+   <alternate_title>
+      <title xml:lang="en">Annotated Bibliography. Interdisciplinary Research on Sociospatial Inequalities in the Urban Context</title>
+      <alternate_title_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AlternateTitle/TranslatedTitle</iri>
+         <label xml:lang="cs">Přeložený název</label>
+         <label xml:lang="en">Translated Title</label>
+      </alternate_title_type>
+   </alternate_title>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0002-3839-6683</iri>
+               <value>0000-0002-3839-6683</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/U-3757-2019</iri>
+               <value>https://www.webofscience.com/wos/author/record/U-3757-2019</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.scopus.com/authid/detail.uri?authorId=57191370418</iri>
+               <value>https://www.scopus.com/authid/detail.uri?authorId=57191370418</value>
+               <scheme>
+                  <iri>https://www.scopus.com/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Lokšová, Terezie</name>
+            <given_name>Terezie</given_name>
+            <family_name>Lokšová</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01hyg6578</iri>
+                  <value>01hyg6578</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Philosophy</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <organization>
+            <iri>https://www.lib.cas.cz/</iri>
+            <name>Knihovna AV ČR, v. v. i.</name>
+         </organization>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Publisher</iri>
+         <label xml:lang="cs">Vydavatel</label>
+         <label xml:lang="en">Publisher</label>
+      </role>
+   </qualified_attribution>
+   <publication_year>2025</publication_year>
+   <time_reference>
+      <temporal_representation>
+         <time_instant>
+            <date>2025-11-06</date>
+         </time_instant>
+      </temporal_representation>
+      <date_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/TimeReference/Issued</iri>
+         <label xml:lang="cs">Datum vydání</label>
+         <label xml:lang="en">Date Issued</label>
+      </date_type>
+   </time_reference>
+   <resource_type>
+      <iri>http://purl.org/coar/resource_type/c_ddb1</iri>
+      <label xml:lang="cs">datová sada</label>
+      <label xml:lang="en">dataset</label>
+   </resource_type>
+   <primary_language>
+      <iri>http://publications.europa.eu/resource/authority/language/CES</iri>
+      <label xml:lang="cs">čeština</label>
+      <label xml:lang="en">Czech</label>
+   </primary_language>
+   <access_rights>
+      <iri>http://purl.org/coar/access_right/c_abf2</iri>
+      <label xml:lang="cs">otevřený přístup</label>
+      <label xml:lang="en">open access</label>
+   </access_rights>
+   <subject>
+      <iri>https://vocabs.ccmm.cz/registry/codelist/SubjectCategory/60000/60100</iri>
+      <label xml:lang="cs">Historie a archeologie</label>
+      <label xml:lang="en">History and archaeology</label>
+      <classification_code>60100</classification_code>
+      <subject_scheme>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/SubjectCategory/</iri>
+         <label xml:lang="en">Subject Category</label>
+      </subject_scheme>
+   </subject>
+   <keyword xml:lang="und">inequality</keyword>
+   <keyword xml:lang="und">social distinction</keyword>
+   <keyword xml:lang="und">gentrification</keyword>
+   <description>
+      <description_text xml:lang="cs">Anotovanou bibliografickou databázi vypracoval odborný tým FLÚ v rozsahu 106 položek shrnujících obsah vědecké literatury tematizované v přehledovém dokumentu „Stav poznání v oblasti studie prostoru nerovnosti“ (duben 2025).</description_text>
+      <description_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/DescriptionType/Abstract</iri>
+         <label xml:lang="cs">Abstrakt</label>
+         <label xml:lang="en">Abstract</label>
+      </description_type>
+   </description>
+   <description>
+      <description_text xml:lang="en">The annotated bibliographic database was compiled by the expert team at Institute of Philosophy CAS and comprises 106 entries summarizing the content of scholarly literature discussed in the overview document “ State of Research on Sociospatial Inequalities in the Urban Context ” (April 2025).</description_text>
+      <description_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/DescriptionType/Abstract</iri>
+         <label xml:lang="cs">Abstrakt</label>
+         <label xml:lang="en">Abstract</label>
+      </description_type>
+   </description>
+   <description>
+      <description_text xml:lang="cs">Původní DataCite publicationYear: 2026. V CCMM je použit rok z DataCite data Issued: 2025-11-06.</description_text>
+      <description_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/DescriptionType/TechnicalInfo</iri>
+         <label xml:lang="cs">Technická informace</label>
+         <label xml:lang="en">Technical Info</label>
+      </description_type>
+   </description>
+   <funding_reference>
+      <local_identifier>EH23_025/0008735</local_identifier>
+      <award_title>Urbanita: nerovnost, adaptace a veřejný prostor měst v historické perspektivě</award_title>
+      <funder>
+         <organization>
+            <identifier>
+               <iri>https://ror.org/037n8p820</iri>
+               <value>037n8p820</value>
+               <scheme>
+                  <iri>https://ror.org/</iri>
+                  <label xml:lang="und">ROR</label>
+                  <notation>ROR</notation>
+               </scheme>
+            </identifier>
+            <name>Ministry of Education, Youth and Sports (MEYS)</name>
+         </organization>
+      </funder>
+   </funding_reference>
+   <funding_reference>
+      <local_identifier>RVO:67985955</local_identifier>
+      <funder>
+         <organization>
+            <identifier>
+               <iri>https://ror.org/053avzc18</iri>
+               <value>053avzc18</value>
+               <scheme>
+                  <iri>https://ror.org/</iri>
+                  <label xml:lang="und">ROR</label>
+                  <notation>ROR</notation>
+               </scheme>
+            </identifier>
+            <name>Czech Academy of Sciences</name>
+         </organization>
+      </funder>
+   </funding_reference>
+   <related_resource>
+      <identifier>
+         <iri>https://doi.org/10.57680/asep.0635698</iri>
+         <value>10.57680/asep.0635698</value>
+         <scheme>
+            <iri>https://doi.org/</iri>
+            <label xml:lang="und">DOI</label>
+            <notation>DOI</notation>
+         </scheme>
+      </identifier>
+      <resource_url>https://doi.org/10.57680/asep.0635698</resource_url>
+      <resource_relation_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/RelationType/IsNewVersionOf</iri>
+         <label xml:lang="cs">je novou verzí (čeho)</label>
+         <label xml:lang="en">is new version of</label>
+      </resource_relation_type>
+   </related_resource>
+   <related_resource>
+      <identifier>
+         <iri>https://doi.org/10.57680/asep.0649980</iri>
+         <value>10.57680/asep.0649980</value>
+         <scheme>
+            <iri>https://doi.org/</iri>
+            <label xml:lang="und">DOI</label>
+            <notation>DOI</notation>
+         </scheme>
+      </identifier>
+      <resource_url>https://doi.org/10.57680/asep.0649980</resource_url>
+      <resource_relation_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/RelationType/IsPreviousVersionOf</iri>
+         <label xml:lang="cs">je předchozí verzí (čeho)</label>
+         <label xml:lang="en">is previous version of</label>
+      </resource_relation_type>
+   </related_resource>
+   <distribution>
+      <distribution_downloadable_file>
+         <title>Anotovana_bibliografie-VZ2.pdf</title>
+         <access_url>https://hdl.handle.net/11104/0371181</access_url>
+         <download_url>
+            <iri>https://asep.lib.cas.cz/arl-cav/cs/csg/?repo=crepo1&amp;key=29939212689</iri>
+         </download_url>
+         <format>
+            <iri>http://publications.europa.eu/resource/authority/file-type/PDF</iri>
+            <label xml:lang="und">PDF</label>
+         </format>
+         <media_type>
+            <iri>https://www.iana.org/assignments/media-types/application/pdf</iri>
+            <label xml:lang="und">application/pdf</label>
+         </media_type>
+         <byte_size>501390</byte_size>
+         <rights>
+            <iri>http://purl.org/coar/access_right/c_abf2</iri>
+            <label xml:lang="cs">otevřený přístup</label>
+            <label xml:lang="en">open access</label>
+         </rights>
+         <licence>
+            <iri>https://creativecommons.org/licenses/by/4.0/legalcode</iri>
+            <title xml:lang="en">Creative Commons Attribution 4.0 International</title>
+         </licence>
+      </distribution_downloadable_file>
+   </distribution>
+</dataset>

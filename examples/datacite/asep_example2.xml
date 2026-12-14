@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resource xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://datacite.org/schema/kernel-4e" xsi:schemaLocation="http://datacite.org/schema/kernel-4 http://schema.datacite.org/meta/kernel-4/metadata.xsd">
+  <identifier identifierType="DOI">10.57680/asep.0656868</identifier>
+  <creators>
+    <creator>
+      <creatorName nameType="Personal">Černušák, Tomáš</creatorName>
+      <givenName>Tomáš</givenName>
+      <familyName>Černušák</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0001-7368-8588</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/AAI-1052-2020</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.scopus.com/authid/detail.uri?authorId=25627532100</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/03tybc759" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of History</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Helan, P.</creatorName>
+      <givenName>P.</givenName>
+      <familyName>Helan</familyName>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Vytlačil, Lukáš M.</creatorName>
+      <givenName>Lukáš M.</givenName>
+      <familyName>Vytlačil</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0002-7662-1159</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/M-7071-2019</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.scopus.com/authid/detail.uri?authorId=57218565041</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/03tybc759" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of History</affiliation>
+    </creator>
+  </creators>
+  <titles>
+    <title xml:lang="cs">Výstavní panely k tématu: Karel Weirich (1906–1981). Český Říman v protinacistickém odboji</title>
+    <title titleType="TranslatedTitle" xml:lang="en">Exhibition Panels: Karel Weirich (1906–1981). A Czech Roman in the Anti-Nazi Resistance</title>
+  </titles>
+  <publisher>ASEP Repository</publisher>
+  <publicationYear>2026</publicationYear>
+  <resourceType resourceTypeGeneral="Dataset">Dataset</resourceType>
+  <subjects>
+    <subject valueURI="">Karel Weirich</subject>
+    <subject valueURI="">anti-Nazi resistance</subject>
+    <subject valueURI="">Italy</subject>
+    <subject valueURI="">Czechoslovak emigration</subject>
+    <subject subjectScheme="Fields of Science and Technology (FOS)" schemeURI="http://www.oecd.org/science/inno/38235147.pdf" valueURI="">FOS: History and Archaeology</subject>
+  </subjects>
+  <dates>
+    <date dateType="Issued">2026-12-09</date>
+  </dates>
+  <language>cs</language>
+  <alternateIdentifiers>
+    <alternateIdentifier alternateIdentifierType="Handle">https://hdl.handle.net/11104/0384303</alternateIdentifier>
+  </alternateIdentifiers>
+  <relatedIdentifiers>
+    <relatedIdentifier relatedIdentifierType="URL" relationType="IsDocumentedBy">https://hdl.handle.net/11104/0383981</relatedIdentifier>
+  </relatedIdentifiers>
+  <descriptions>
+    <description xml:lang="cs" descriptionType="Abstract">Dataset obsahuje kompletní soubor 8 výstavních panelů k výstavě &amp;apos;Karel Weirich (1906–1981). Český Říman v protinacistickém odboji&amp;apos;. Panely formou odborných textů a dobového fotografického materiálu dokumentují život a exilové působení novináře a odbojáře Karla Weiricha ve Vatikánu a v Itálii během druhé světové války. Soubor je uložen v tiskové kvalitě ve formátu PDF se strojově čitelnou textovou vrstvou (full-text searchable), což umožňuje přímé vyhledávání v českých i italských textech.</description>
+    <description xml:lang="en" descriptionType="Abstract">This dataset comprises a complete set of 8 exhibition panels created for the exhibition &amp;apos;Karel Weirich (1906–1981). A Czech Roman in the Anti-Nazi Resistance&amp;apos;. Through historical texts and archival photographs, the panels document the life and exile activities of the Czech journalist and resistance fighter Karel Weirich in the Vatican and Italy during World War II. The files are provided in print-ready PDF format containing machine-readable text layers, allowing full-text search across both Czech and Italian content.</description>
+  </descriptions>
+  <sizes>
+    <size>162.6 MB</size>
+  </sizes>
+  <rightsList>
+    <rights xml:lang="en" schemeURI="https://spdx.org/licenses/" rightsIdentifierScheme="SPDX" rightsIdentifier="CC-BY-NC-ND-4.0" rightsURI="https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode">Creative Commons Attribution Non Commercial No Derivatives 4.0 International</rights>
+  </rightsList>
+  <fundingReferences>
+    <fundingReference>
+      <funderName>Czech Academy of Sciences</funderName>
+      <funderIdentifier funderIdentifierType="ROR">https://ror.org/053avzc18</funderIdentifier>
+      <awardNumber>RVO:67985963</awardNumber>
+    </fundingReference>
+  </fundingReferences>
+</resource>

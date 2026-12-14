@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resource xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://datacite.org/schema/kernel-4e" xsi:schemaLocation="http://datacite.org/schema/kernel-4 http://schema.datacite.org/meta/kernel-4/metadata.xsd">
+  <identifier identifierType="DOI">10.57680/asep.0654688</identifier>
+  <creators>
+    <creator>
+      <creatorName nameType="Personal">Faktorová, Veronika</creatorName>
+      <givenName>Veronika</givenName>
+      <familyName>Faktorová</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0002-5057-8113</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/JXL-6857-2024</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.scopus.com/authid/detail.uri?authorId=35791821300</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01vr20t27" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Czech Literature</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Smyčka, Václav</creatorName>
+      <givenName>Václav</givenName>
+      <familyName>Smyčka</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0002-5013-7465</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/C-2432-2016</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.scopus.com/authid/detail.uri?authorId=56310238300</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01vr20t27" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Czech Literature</affiliation>
+    </creator>
+  </creators>
+  <titles>
+    <title xml:lang="cs">Ženy mohou – osobnosti a organizace spojené s místy v Praze</title>
+    <title titleType="TranslatedTitle" xml:lang="en">Women Can – Individuals and Organizations Associated with Places in Prague</title>
+  </titles>
+  <publisher>ASEP Repository</publisher>
+  <publicationYear>2026</publicationYear>
+  <resourceType resourceTypeGeneral="Dataset">Dataset</resourceType>
+  <subjects>
+    <subject valueURI="">women’s emancipation</subject>
+    <subject valueURI="">Czech and German women writers</subject>
+    <subject valueURI="">language identities</subject>
+    <subject subjectScheme="Fields of Science and Technology (FOS)" schemeURI="http://www.oecd.org/science/inno/38235147.pdf" valueURI="">FOS: Languages and Literature</subject>
+  </subjects>
+  <dates>
+    <date dateType="Issued">2026-11-03</date>
+  </dates>
+  <language>cs</language>
+  <alternateIdentifiers>
+    <alternateIdentifier alternateIdentifierType="Handle">https://hdl.handle.net/11104/0382618</alternateIdentifier>
+  </alternateIdentifiers>
+  <descriptions>
+    <description xml:lang="cs" descriptionType="Abstract">Interaktivní mapy webu zenymohou.cz nyní nově přináší díky spolupráci s Gender studies, o.p. s. obsah zaměřený na německy píšící spisovatelky českých zemí 19. století. Tyto osobnosti, dosud zcela opomíjené, doplnily stávající přehled orientovaný jen na českojazyčné zastoupení kulturních a literárních aktérek, respektive s nimi souvisejících českých institucí. Obraz minulosti, který tyto mapy nyní veřejnosti poskytují, je tím pestřejší, lépe odpovídá různosti jazykových identit doby a poskytuje i komplexnější obraz minulosti ženské emancipace v českých zemích. Dataset obsahuje strukturované údaje o osobnostech a organizacích spojených s konkrétními místy v Praze. Data byla připravena jako podklad pro vytvoření části online mapy projektu Ženy mohou.</description>
+    <description xml:lang="en" descriptionType="Abstract">Thanks to collaboration with Gender Studies, o.p.s., the interactive maps on the zenymohou.cz website now feature content focusing on German-writing female authors from the Czech lands in the 19th century. These writers, who had previously been completely overlooked, have supplemented the existing overview, which had focused solely on Czech-speaking woman authors and on the associated Czech institutions. The image of the past that these maps now present to the public is thus more varied, better reflects the diversity of language identities of the time, and also provides a more comprehensive story of the history of women’s emancipation in the Czech lands. The dataset contains structured data on individuals and organizations associated with specific locations in Prague. The data were prepared as a basis for creating a section of the online map of the Ženy mohou project.</description>
+  </descriptions>
+  <sizes>
+    <size>10.4 MB</size>
+    <size>1 MB</size>
+    <size>42.1 KB</size>
+    <size>24.9 KB</size>
+    <size>6.6 KB</size>
+    <size>4.9 KB</size>
+  </sizes>
+  <rightsList>
+    <rights xml:lang="en" schemeURI="https://spdx.org/licenses/" rightsIdentifierScheme="SPDX" rightsIdentifier="CC-BY-4.0" rightsURI="https://creativecommons.org/licenses/by/4.0/legalcode">Creative Commons Attribution 4.0 International</rights>
+  </rightsList>
+    <geoLocations>
+      <geoLocation>
+      <geoLocationPlace>CZ, Praha</geoLocationPlace>
+      </geoLocation>
+    </geoLocations>
+  <fundingReferences>
+    <fundingReference>
+      <funderName>Czech Academy of Sciences</funderName>
+      <funderIdentifier funderIdentifierType="ROR">https://ror.org/053avzc18</funderIdentifier>
+      <awardNumber>StrategieAV21/32</awardNumber>
+      <awardTitle>Identity ve světě válek a krizí</awardTitle>
+    </fundingReference>
+    <fundingReference>
+      <funderName>Czech Academy of Sciences</funderName>
+      <funderIdentifier funderIdentifierType="ROR">https://ror.org/053avzc18</funderIdentifier>
+      <awardNumber>RVO:68378068</awardNumber>
+    </fundingReference>
+  </fundingReferences>
+</resource>

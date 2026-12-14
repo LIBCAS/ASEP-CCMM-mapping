@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataset xmlns="https://schema.ccmm.cz/research-data/2.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://schema.ccmm.cz/research-data/2.0 https://model.ccmm.cz/research-data/dataset/schema.xsd">
+   <iri>https://doi.org/10.57680/asep.0654688</iri>
+   <metadata_identification>
+      <qualified_attribution>
+         <attributed_agent>
+            <organization>
+               <iri>https://www.lib.cas.cz/</iri>
+               <name>Knihovna AV ČR, v. v. i.</name>
+            </organization>
+         </attributed_agent>
+         <role>
+            <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Contributor/DataManager</iri>
+            <label xml:lang="cs">Správce dat</label>
+            <label xml:lang="en">Data Manager</label>
+         </role>
+      </qualified_attribution>
+      <date_updated>2026-12-14</date_updated>
+      <conforms_to_standard>
+         <iri>https://schema.ccmm.cz/research-data/2.0.0</iri>
+         <label xml:lang="en">Czech Core Metadata Model for Research Data 2.0.0</label>
+      </conforms_to_standard>
+      <original_repository>
+         <iri>https://asep.lib.cas.cz/</iri>
+         <label xml:lang="en">ASEP Repository</label>
+         <description xml:lang="cs">Datový repozitář ASEP Akademie věd České republiky.</description>
+         <qualified_attribution>
+            <attributed_agent>
+               <organization>
+                  <iri>https://www.lib.cas.cz/</iri>
+                  <name>Knihovna AV ČR, v. v. i.</name>
+               </organization>
+            </attributed_agent>
+            <role>
+               <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Publisher</iri>
+               <label xml:lang="cs">Vydavatel</label>
+               <label xml:lang="en">Publisher</label>
+            </role>
+         </qualified_attribution>
+      </original_repository>
+   </metadata_identification>
+   <identifier>
+      <iri>https://doi.org/10.57680/asep.0654688</iri>
+      <value>10.57680/asep.0654688</value>
+      <scheme>
+         <iri>https://doi.org/</iri>
+         <label xml:lang="und">DOI</label>
+         <notation>DOI</notation>
+      </scheme>
+   </identifier>
+   <identifier>
+      <iri>https://hdl.handle.net/11104/0382618</iri>
+      <value>11104/0382618</value>
+      <scheme>
+         <iri>https://hdl.handle.net/</iri>
+         <label xml:lang="und">Handle</label>
+         <notation>Handle</notation>
+      </scheme>
+   </identifier>
+   <title>Ženy mohou – osobnosti a organizace spojené s místy v Praze</title>
+   <alternate_title>
+      <title xml:lang="en">Women Can – Individuals and Organizations Associated with Places in Prague</title>
+      <alternate_title_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AlternateTitle/TranslatedTitle</iri>
+         <label xml:lang="cs">Přeložený název</label>
+         <label xml:lang="en">Translated Title</label>
+      </alternate_title_type>
+   </alternate_title>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0002-5057-8113</iri>
+               <value>0000-0002-5057-8113</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/JXL-6857-2024</iri>
+               <value>https://www.webofscience.com/wos/author/record/JXL-6857-2024</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.scopus.com/authid/detail.uri?authorId=35791821300</iri>
+               <value>https://www.scopus.com/authid/detail.uri?authorId=35791821300</value>
+               <scheme>
+                  <iri>https://www.scopus.com/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Faktorová, Veronika</name>
+            <given_name>Veronika</given_name>
+            <family_name>Faktorová</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01vr20t27</iri>
+                  <value>01vr20t27</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Czech Literature</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0002-5013-7465</iri>
+               <value>0000-0002-5013-7465</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/C-2432-2016</iri>
+               <value>https://www.webofscience.com/wos/author/record/C-2432-2016</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.scopus.com/authid/detail.uri?authorId=56310238300</iri>
+               <value>https://www.scopus.com/authid/detail.uri?authorId=56310238300</value>
+               <scheme>
+                  <iri>https://www.scopus.com/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Smyčka, Václav</name>
+            <given_name>Václav</given_name>
+            <family_name>Smyčka</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/01vr20t27</iri>
+                  <value>01vr20t27</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Czech Literature</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <organization>
+            <iri>https://www.lib.cas.cz/</iri>
+            <name>Knihovna AV ČR, v. v. i.</name>
+         </organization>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Publisher</iri>
+         <label xml:lang="cs">Vydavatel</label>
+         <label xml:lang="en">Publisher</label>
+      </role>
+   </qualified_attribution>
+   <publication_year>2026</publication_year>
+   <time_reference>
+      <temporal_representation>
+         <time_instant>
+            <date>2026-11-03</date>
+         </time_instant>
+      </temporal_representation>
+      <date_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/TimeReference/Issued</iri>
+         <label xml:lang="cs">Datum vydání</label>
+         <label xml:lang="en">Date Issued</label>
+      </date_type>
+   </time_reference>
+   <resource_type>
+      <iri>http://purl.org/coar/resource_type/c_ddb1</iri>
+      <label xml:lang="cs">datová sada</label>
+      <label xml:lang="en">dataset</label>
+   </resource_type>
+   <primary_language>
+      <iri>http://publications.europa.eu/resource/authority/language/CES</iri>
+      <label xml:lang="cs">čeština</label>
+      <label xml:lang="en">Czech</label>
+   </primary_language>
+   <access_rights>
+      <iri>http://purl.org/coar/access_right/c_abf2</iri>
+      <label xml:lang="cs">otevřený přístup</label>
+      <label xml:lang="en">open access</label>
+   </access_rights>
+   <subject>
+      <iri>https://vocabs.ccmm.cz/registry/codelist/SubjectCategory/60000/60200</iri>
+      <label xml:lang="cs">Jazyky a literatura</label>
+      <label xml:lang="en">Languages and literature</label>
+      <classification_code>60200</classification_code>
+      <subject_scheme>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/SubjectCategory/</iri>
+         <label xml:lang="en">Subject Category</label>
+      </subject_scheme>
+   </subject>
+   <keyword xml:lang="und">women’s emancipation</keyword>
+   <keyword xml:lang="und">Czech and German women writers</keyword>
+   <keyword xml:lang="und">language identities</keyword>
+   <description>
+      <description_text xml:lang="cs">Interaktivní mapy webu zenymohou.cz nyní nově přináší díky spolupráci s Gender studies, o.p. s. obsah zaměřený na německy píšící spisovatelky českých zemí 19. století. Tyto osobnosti, dosud zcela opomíjené, doplnily stávající přehled orientovaný jen na českojazyčné zastoupení kulturních a literárních aktérek, respektive s nimi souvisejících českých institucí. Obraz minulosti, který tyto mapy nyní veřejnosti poskytují, je tím pestřejší, lépe odpovídá různosti jazykových identit doby a poskytuje i komplexnější obraz minulosti ženské emancipace v českých zemích. Dataset obsahuje strukturované údaje o osobnostech a organizacích spojených s konkrétními místy v Praze. Data byla připravena jako podklad pro vytvoření části online mapy projektu Ženy mohou.</description_text>
+      <description_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/DescriptionType/Abstract</iri>
+         <label xml:lang="cs">Abstrakt</label>
+         <label xml:lang="en">Abstract</label>
+      </description_type>
+   </description>
+   <description>
+      <description_text xml:lang="en">Thanks to collaboration with Gender Studies, o.p.s., the interactive maps on the zenymohou.cz website now feature content focusing on German-writing female authors from the Czech lands in the 19th century. These writers, who had previously been completely overlooked, have supplemented the existing overview, which had focused solely on Czech-speaking woman authors and on the associated Czech institutions. The image of the past that these maps now present to the public is thus more varied, better reflects the diversity of language identities of the time, and also provides a more comprehensive story of the history of women’s emancipation in the Czech lands. The dataset contains structured data on individuals and organizations associated with specific locations in Prague. The data were prepared as a basis for creating a section of the online map of the Ženy mohou project.</description_text>
+      <description_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/DescriptionType/Abstract</iri>
+         <label xml:lang="cs">Abstrakt</label>
+         <label xml:lang="en">Abstract</label>
+      </description_type>
+   </description>
+   <location>
+      <label xml:lang="und">CZ, Praha</label>
+      <relation_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/LocationRelation/Other</iri>
+         <label xml:lang="cs">Jiné</label>
+         <label xml:lang="en">Other</label>
+      </relation_type>
+   </location>
+   <funding_reference>
+      <local_identifier>StrategieAV21/32</local_identifier>
+      <award_title>Identity ve světě válek a krizí</award_title>
+      <funder>
+         <organization>
+            <identifier>
+               <iri>https://ror.org/053avzc18</iri>
+               <value>053avzc18</value>
+               <scheme>
+                  <iri>https://ror.org/</iri>
+                  <label xml:lang="und">ROR</label>
+                  <notation>ROR</notation>
+               </scheme>
+            </identifier>
+            <name>Czech Academy of Sciences</name>
+         </organization>
+      </funder>
+   </funding_reference>
+   <funding_reference>
+      <local_identifier>RVO:68378068</local_identifier>
+      <funder>
+         <organization>
+            <identifier>
+               <iri>https://ror.org/053avzc18</iri>
+               <value>053avzc18</value>
+               <scheme>
+                  <iri>https://ror.org/</iri>
+                  <label xml:lang="und">ROR</label>
+                  <notation>ROR</notation>
+               </scheme>
+            </identifier>
+            <name>Czech Academy of Sciences</name>
+         </organization>
+      </funder>
+   </funding_reference>
+   <distribution>
+      <distribution_downloadable_file>
+         <title>zenymohou.cz_mapa_full.png</title>
+         <access_url>https://hdl.handle.net/11104/0382618</access_url>
+         <download_url>
+            <iri>https://asep.lib.cas.cz/arl-cav/cs/csg/?repo=crepo1&amp;key=87640310458</iri>
+         </download_url>
+         <format>
+            <iri>http://publications.europa.eu/resource/authority/file-type/PNG</iri>
+            <label xml:lang="und">PNG</label>
+         </format>
+         <media_type>
+            <iri>https://www.iana.org/assignments/media-types/image/png</iri>
+            <label xml:lang="und">image/png</label>
+         </media_type>
+         <byte_size>10387813</byte_size>
+         <rights>
+            <iri>http://purl.org/coar/access_right/c_abf2</iri>
+            <label xml:lang="cs">otevřený přístup</label>
+            <label xml:lang="en">open access</label>
+         </rights>
+         <licence>
+            <iri>https://creativecommons.org/licenses/by/4.0/legalcode</iri>
+            <title xml:lang="en">Creative Commons Attribution 4.0 International</title>
+         </licence>
+      </distribution_downloadable_file>
+   </distribution>
+   <distribution>
+      <distribution_downloadable_file>
+         <title>zenymohou.cz_mapa.png</title>
+         <access_url>https://hdl.handle.net/11104/0382618</access_url>
+         <download_url>
+            <iri>https://asep.lib.cas.cz/arl-cav/cs/csg/?repo=crepo1&amp;key=23635265754</iri>
+         </download_url>
+         <format>
+            <iri>http://publications.europa.eu/resource/authority/file-type/PNG</iri>
+            <label xml:lang="und">PNG</label>
+         </format>
+         <media_type>
+            <iri>https://www.iana.org/assignments/media-types/image/png</iri>
+            <label xml:lang="und">image/png</label>
+         </media_type>
+         <byte_size>1038118</byte_size>
+         <rights>
+            <iri>http://purl.org/coar/access_right/c_abf2</iri>
+            <label xml:lang="cs">otevřený přístup</label>
+            <label xml:lang="en">open access</label>
+         </rights>
+         <licence>
+            <iri>https://creativecommons.org/licenses/by/4.0/legalcode</iri>
+            <title xml:lang="en">Creative Commons Attribution 4.0 International</title>
+         </licence>
+      </distribution_downloadable_file>
+   </distribution>
+   <distribution>
+      <distribution_downloadable_file>
+         <title>zeny_mohou_uvodni_medailonky_original_data.docx</title>
+         <access_url>https://hdl.handle.net/11104/0382618</access_url>
+         <download_url>
+            <iri>https://asep.lib.cas.cz/arl-cav/cs/csg/?repo=crepo1&amp;key=23166101225</iri>
+         </download_url>
+         <format>
+            <iri>http://publications.europa.eu/resource/authority/file-type/DOCX</iri>
+            <label xml:lang="und">DOCX</label>
+         </format>
+         <media_type>
+            <iri>https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.wordprocessingml.document</iri>
+            <label xml:lang="und">application/vnd.openxmlformats-officedocument.wordprocessingml.document</label>
+         </media_type>
+         <byte_size>42148</byte_size>
+         <rights>
+            <iri>http://purl.org/coar/access_right/c_abf2</iri>
+            <label xml:lang="cs">otevřený přístup</label>
+            <label xml:lang="en">open access</label>
+         </rights>
+         <licence>
+            <iri>https://creativecommons.org/licenses/by/4.0/legalcode</iri>
+            <title xml:lang="en">Creative Commons Attribution 4.0 International</title>
+         </licence>
+      </distribution_downloadable_file>
+   </distribution>
+   <distribution>
+      <distribution_downloadable_file>
+         <title>zeny_mohou_strukturovana_data_osobnosti.csv</title>
+         <access_url>https://hdl.handle.net/11104/0382618</access_url>
+         <download_url>
+            <iri>https://asep.lib.cas.cz/arl-cav/cs/csg/?repo=crepo1&amp;key=84740021257</iri>
+         </download_url>
+         <format>
+            <iri>http://publications.europa.eu/resource/authority/file-type/CSV</iri>
+            <label xml:lang="und">CSV</label>
+         </format>
+         <media_type>
+            <iri>https://www.iana.org/assignments/media-types/text/csv</iri>
+            <label xml:lang="und">text/csv</label>
+         </media_type>
+         <byte_size>24890</byte_size>
+         <rights>
+            <iri>http://purl.org/coar/access_right/c_abf2</iri>
+            <label xml:lang="cs">otevřený přístup</label>
+            <label xml:lang="en">open access</label>
+         </rights>
+         <licence>
+            <iri>https://creativecommons.org/licenses/by/4.0/legalcode</iri>
+            <title xml:lang="en">Creative Commons Attribution 4.0 International</title>
+         </licence>
+      </distribution_downloadable_file>
+   </distribution>
+   <distribution>
+      <distribution_downloadable_file>
+         <title>zeny_mohou_strukturovana_data_organizace.csv</title>
+         <access_url>https://hdl.handle.net/11104/0382618</access_url>
+         <download_url>
+            <iri>https://asep.lib.cas.cz/arl-cav/cs/csg/?repo=crepo1&amp;key=75211460439</iri>
+         </download_url>
+         <format>
+            <iri>http://publications.europa.eu/resource/authority/file-type/CSV</iri>
+            <label xml:lang="und">CSV</label>
+         </format>
+         <media_type>
+            <iri>https://www.iana.org/assignments/media-types/text/csv</iri>
+            <label xml:lang="und">text/csv</label>
+         </media_type>
+         <byte_size>6573</byte_size>
+         <rights>
+            <iri>http://purl.org/coar/access_right/c_abf2</iri>
+            <label xml:lang="cs">otevřený přístup</label>
+            <label xml:lang="en">open access</label>
+         </rights>
+         <licence>
+            <iri>https://creativecommons.org/licenses/by/4.0/legalcode</iri>
+            <title xml:lang="en">Creative Commons Attribution 4.0 International</title>
+         </licence>
+      </distribution_downloadable_file>
+   </distribution>
+   <distribution>
+      <distribution_downloadable_file>
+         <title>readme.txt</title>
+         <access_url>https://hdl.handle.net/11104/0382618</access_url>
+         <download_url>
+            <iri>https://asep.lib.cas.cz/arl-cav/cs/csg/?repo=crepo1&amp;key=24987823443</iri>
+         </download_url>
+         <format>
+            <iri>http://publications.europa.eu/resource/authority/file-type/TXT</iri>
+            <label xml:lang="und">TXT</label>
+         </format>
+         <media_type>
+            <iri>https://www.iana.org/assignments/media-types/text/plain</iri>
+            <label xml:lang="und">text/plain</label>
+         </media_type>
+         <byte_size>4915</byte_size>
+         <rights>
+            <iri>http://purl.org/coar/access_right/c_abf2</iri>
+            <label xml:lang="cs">otevřený přístup</label>
+            <label xml:lang="en">open access</label>
+         </rights>
+         <licence>
+            <iri>https://creativecommons.org/licenses/by/4.0/legalcode</iri>
+            <title xml:lang="en">Creative Commons Attribution 4.0 International</title>
+         </licence>
+      </distribution_downloadable_file>
+   </distribution>
+</dataset>

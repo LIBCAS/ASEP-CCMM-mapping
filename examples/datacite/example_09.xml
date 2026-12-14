@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resource xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://datacite.org/schema/kernel-4e" xsi:schemaLocation="http://datacite.org/schema/kernel-4 http://schema.datacite.org/meta/kernel-4/metadata.xsd">
+  <identifier identifierType="DOI">10.57680/asep.0640420</identifier>
+  <creators>
+    <creator>
+      <creatorName nameType="Personal">Večeřová, Kristýna</creatorName>
+      <givenName>Kristýna</givenName>
+      <familyName>Večeřová</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0002-1655-1400</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/G-9436-2014</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.scopus.com/authid/detail.uri?authorId=18438928200</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01v5hek98" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Global Change Research Institute</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Pompeiano, Antonio</creatorName>
+      <givenName>Antonio</givenName>
+      <familyName>Pompeiano</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0001-7375-1014</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/A-1330-2017</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.scopus.com/authid/detail.uri?authorId=51665645100</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01v5hek98" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Global Change Research Institute</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Oravec, Michal</creatorName>
+      <givenName>Michal</givenName>
+      <familyName>Oravec</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0002-2506-5826</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/G-9681-2014</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.scopus.com/authid/detail.uri?authorId=56075686200</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01v5hek98" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Global Change Research Institute</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Holub, Petr</creatorName>
+      <givenName>Petr</givenName>
+      <familyName>Holub</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0002-3582-7900</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/B-4389-2013</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.scopus.com/authid/detail.uri?authorId=36752729900</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01v5hek98" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Global Change Research Institute</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Veselá, Barbora</creatorName>
+      <givenName>Barbora</givenName>
+      <familyName>Veselá</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0009-0003-7193-5882</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/H-4220-2014</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.scopus.com/authid/detail.uri?authorId=57221554813</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01v5hek98" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Global Change Research Institute</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Escandón, M.</creatorName>
+      <givenName>M.</givenName>
+      <familyName>Escandón</familyName>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Valledor, L.</creatorName>
+      <givenName>L.</givenName>
+      <familyName>Valledor</familyName>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Klem, Karel</creatorName>
+      <givenName>Karel</givenName>
+      <familyName>Klem</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0002-6105-0429</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/G-9726-2014</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.scopus.com/authid/detail.uri?authorId=55897742400</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01v5hek98" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Global Change Research Institute</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Urban, Otmar</creatorName>
+      <givenName>Otmar</givenName>
+      <familyName>Urban</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0002-1716-8876</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/J-7432-2012</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.scopus.com/authid/detail.uri?authorId=56007394100</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01v5hek98" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Global Change Research Institute</affiliation>
+    </creator>
+  </creators>
+  <titles>
+    <title xml:lang="cs">Primární metabolomická datová sada pro studium aklimace buku lesního (Fagus sylvatica) napříč gradienty nadmořské výšky, světelných podmínkami v koruně a sezóny</title>
+    <title titleType="TranslatedTitle" xml:lang="en">Primary metabolomics dataset for European beech (Fagus sylvatica) acclimatization across altitude, canopy light, and season</title>
+  </titles>
+  <publisher>ASEP Repository</publisher>
+  <publicationYear>2026</publicationYear>
+  <resourceType resourceTypeGeneral="Dataset">Dataset</resourceType>
+  <subjects>
+    <subject valueURI="">environmental metabolomics</subject>
+    <subject valueURI="">Fagus sylvatica</subject>
+    <subject valueURI="">altitude</subject>
+    <subject valueURI="">canopy light</subject>
+    <subject valueURI="">season</subject>
+    <subject valueURI="">HPLC–HRMS</subject>
+    <subject valueURI="">KEGG/MassBank/PlantCyc</subject>
+    <subject subjectScheme="Fields of Science and Technology (FOS)" schemeURI="http://www.oecd.org/science/inno/38235147.pdf" valueURI="">FOS: Biological sciences</subject>
+  </subjects>
+  <dates>
+    <date dateType="Issued">2025-10-24</date>
+  </dates>
+  <language>en</language>
+  <alternateIdentifiers>
+    <alternateIdentifier alternateIdentifierType="Handle">https://hdl.handle.net/11104/0370840</alternateIdentifier>
+  </alternateIdentifiers>
+  <descriptions>
+    <description xml:lang="cs" descriptionType="Abstract">Tato datová sada obsahuje primární metabolomická data listů buku lesního (Fagus sylvatica) pro zhodnocení, jak se tato dřevina dokáže přizpůsobit podmínkám přirozených gradientů prostředí (nadmořská výška, světelné podmínky uvnitř koruny a sezóna) v horských lesích střední Evropy. Datová sada obsahuje kompletní soubor všech detekovaných metabolitů, anotace metabolitů (KEGG, MassBank, PlantCyc) a souhrny metabolických drah KEGG, spolu s metadaty vzorků.  Tato data byla použita k testování samostatných i interaktivních efektů nadmořské výšky, dostupnosti světla a sezóny na zastoupení listových metabolitů a metabolických drah, jak je uvedeno v: K. Večeřová, A. Pompeiano, M. Oravec, P. Holub, B. Veselá, M. Escandón, L. Valledor, K. Klem, O. Urban (2025) Environmental metabolomics reveals acclimatization mechanisms of European beech trees to natural altitudinal, light, and seasonal gradients. Plant Physiology and Biochemistry. DOI: 10.1016/j.plaphy.2025.110678.</description>
+    <description xml:lang="en" descriptionType="Abstract">This dataset contains the primary leaf metabolomics data to evaluate how European beech acclimatizes to natural environmental gradients of altitude, within-canopy light, and season in Central European mountain forests. It contains complete dataset of all detected metabolites, metabolite annotations (KEGG, MassBank, PlantCyc), and KEGG pathway summaries, together with sample metadata.  These data were used to test the individual and interactive effects of altitude, light availability, and season on beech leaf metabolite abundances and pathway-level patterns, as reported in: K. Večeřová, A. Pompeiano, M. Oravec, P. Holub, B. Veselá, M. Escandón, L. Valledor, K. Klem, O. Urban (2025) Environmental metabolomics reveals acclimatization mechanisms of European beech trees to natural altitudinal, light, and seasonal gradients. Plant Physiology and Biochemistry (DOI: 10.1016/j.plaphy.2025.110678).</description>
+  </descriptions>
+  <sizes>
+    <size>6.6 MB</size>
+  </sizes>
+  <rightsList>
+    <rights xml:lang="en" schemeURI="https://spdx.org/licenses/" rightsIdentifierScheme="SPDX" rightsIdentifier="CC-BY-4.0" rightsURI="https://creativecommons.org/licenses/by/4.0/legalcode">Creative Commons Attribution 4.0 International</rights>
+  </rightsList>
+  <fundingReferences>
+    <fundingReference>
+      <funderName>Czech Science Foundation (CSF)</funderName>
+      <funderIdentifier funderIdentifierType="ROR">https://ror.org/01pv73b02</funderIdentifier>
+      <awardNumber>GA23-07583S</awardNumber>
+      <awardTitle>Vztah mezi transpirací a koloběhem vápníku. Co odpovídá za co?</awardTitle>
+    </fundingReference>
+    <fundingReference>
+      <funderName>Ministry of Education, Youth and Sports (MEYS)</funderName>
+      <funderIdentifier funderIdentifierType="ROR">https://ror.org/037n8p820</funderIdentifier>
+      <awardNumber>EH22_008/0004635</awardNumber>
+      <awardTitle>AdAgriF - Pokročilé metody redukce emisí a sekvestrace skleníkových plynů v zemědělské a lesní krajině pro mitigaci změny klimatu</awardTitle>
+    </fundingReference>
+    <fundingReference>
+      <funderName>Czech Academy of Sciences</funderName>
+      <funderIdentifier funderIdentifierType="ROR">https://ror.org/053avzc18</funderIdentifier>
+      <awardNumber>RVO:86652079</awardNumber>
+    </fundingReference>
+    <fundingReference>
+      <funderName>Ministry of Education, Youth and Sports (MEYS)</funderName>
+      <funderIdentifier funderIdentifierType="ROR">https://ror.org/037n8p820</funderIdentifier>
+      <awardNumber>CzeCOS IV - 90248</awardNumber>
+      <awardTitle>CzeCOS IV</awardTitle>
+    </fundingReference>
+  </fundingReferences>
+</resource>

@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resource xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://datacite.org/schema/kernel-4e" xsi:schemaLocation="http://datacite.org/schema/kernel-4 http://schema.datacite.org/meta/kernel-4/metadata.xsd">
+  <identifier identifierType="DOI">10.57680/asep.0656216</identifier>
+  <creators>
+    <creator>
+      <creatorName nameType="Personal">Cebe, Renáta</creatorName>
+      <givenName>Renáta</givenName>
+      <familyName>Cebe</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0009-0004-6681-8953</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/HSG-9997-2023</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01vr20t27" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Czech Literature</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Dlabajová, Nikola</creatorName>
+      <givenName>Nikola</givenName>
+      <familyName>Dlabajová</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0009-0006-6389-0284</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/HSG-1712-2023</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01vr20t27" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Czech Literature</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Flanderka, Jakub</creatorName>
+      <givenName>Jakub</givenName>
+      <familyName>Flanderka</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0002-7494-902X</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/H-6901-2014</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.scopus.com/authid/detail.uri?authorId=55634989600</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01vr20t27" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Czech Literature</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Fottová, Magdaléna</creatorName>
+      <givenName>Magdaléna</givenName>
+      <familyName>Fottová</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0009-0008-4532-1082</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/L-4606-2016</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01vr20t27" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Czech Literature</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Gnot, Anna</creatorName>
+      <givenName>Anna</givenName>
+      <familyName>Gnot</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0002-5191-4668</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/E-9553-2018</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01vr20t27" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Czech Literature</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Halabrínová, Lucie</creatorName>
+      <givenName>Lucie</givenName>
+      <familyName>Halabrínová</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0009-0006-7810-782X</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/AAO-4464-2020</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01vr20t27" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Czech Literature</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Řadová Holanová, Markéta</creatorName>
+      <givenName>Markéta</givenName>
+      <familyName>Řadová Holanová</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0002-7945-873X</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/H-6909-2014</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.scopus.com/authid/detail.uri?authorId=57194168012</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01vr20t27" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Czech Literature</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Malínek, Vojtěch</creatorName>
+      <givenName>Vojtěch</givenName>
+      <familyName>Malínek</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0002-9553-5993</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/H-6854-2014</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.scopus.com/authid/detail.uri?authorId=36114341800</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01vr20t27" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Czech Literature</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Maršíková, Lucie</creatorName>
+      <givenName>Lucie</givenName>
+      <familyName>Maršíková</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0002-0787-6780</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/HSG-2142-2023</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01vr20t27" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Czech Literature</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Melichar, Dominik</creatorName>
+      <givenName>Dominik</givenName>
+      <familyName>Melichar</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0002-8554-5231</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/AAP-4398-2020</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01vr20t27" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Czech Literature</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Mikešová, Iveta</creatorName>
+      <givenName>Iveta</givenName>
+      <familyName>Mikešová</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0002-2495-5480</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/H-6855-2014</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01vr20t27" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Czech Literature</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Nevyhoštěný, Pavel</creatorName>
+      <givenName>Pavel</givenName>
+      <familyName>Nevyhoštěný</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0001-7021-1389</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/AAO-7376-2020</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01vr20t27" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Czech Literature</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Romanová, Gabriela</creatorName>
+      <givenName>Gabriela</givenName>
+      <familyName>Romanová</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0003-2690-7172</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/L-5379-2016</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.scopus.com/authid/detail.uri?authorId=57193534123</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01vr20t27" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Czech Literature</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Řehák, Daniel</creatorName>
+      <givenName>Daniel</givenName>
+      <familyName>Řehák</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0001-8935-4638</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/H-6946-2014</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01vr20t27" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Czech Literature</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Sieberová, Jana</creatorName>
+      <givenName>Jana</givenName>
+      <familyName>Sieberová</familyName>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/NLN-6910-2025</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01vr20t27" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Czech Literature</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Sládková, Lenka</creatorName>
+      <givenName>Lenka</givenName>
+      <familyName>Sládková</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0002-1267-7807</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/P-7185-2015</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01vr20t27" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Czech Literature</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Sladovníková, Šárka</creatorName>
+      <givenName>Šárka</givenName>
+      <familyName>Sladovníková</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0003-2122-9122</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/JFA-4449-2023</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.scopus.com/authid/detail.uri?authorId=57213161497</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01vr20t27" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Czech Literature</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Slavíková, Tereza</creatorName>
+      <givenName>Tereza</givenName>
+      <familyName>Slavíková</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0002-9063-0350</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/Y-8787-2019</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01vr20t27" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Czech Literature</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Šimáček, Daniel</creatorName>
+      <givenName>Daniel</givenName>
+      <familyName>Šimáček</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0009-0008-0451-8321</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/NKP-2888-2025</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01vr20t27" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Czech Literature</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Škubalová, Marta</creatorName>
+      <givenName>Marta</givenName>
+      <familyName>Škubalová</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0002-8400-6893</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/AAB-8410-2020</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01vr20t27" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Czech Literature</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Trnková, Vendula</creatorName>
+      <givenName>Vendula</givenName>
+      <familyName>Trnková</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0001-7784-4197</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/H-6955-2014</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01vr20t27" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Czech Literature</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Vargová, Jana</creatorName>
+      <givenName>Jana</givenName>
+      <familyName>Vargová</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0009-0002-4517-6096</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/AAO-2575-2020</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01vr20t27" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Czech Literature</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Vimr, Ondřej</creatorName>
+      <givenName>Ondřej</givenName>
+      <familyName>Vimr</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0002-9364-0685</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/AAD-5497-2019</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01vr20t27" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Czech Literature</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Zajíčková, Kateřina</creatorName>
+      <givenName>Kateřina</givenName>
+      <familyName>Zajíčková</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0001-9068-0457</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/HRA-1328-2023</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01vr20t27" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Czech Literature</affiliation>
+    </creator>
+  </creators>
+  <titles>
+    <title xml:lang="cs">Česká literární bibliografie</title>
+    <title titleType="TranslatedTitle" xml:lang="en">Czech Literary Bibliography</title>
+    <title titleType="AlternativeTitle">Česká literární bibliografie – říjen 2026</title>
+  </titles>
+  <publisher>ASEP Repository</publisher>
+  <publicationYear>2026</publicationYear>
+  <resourceType resourceTypeGeneral="Dataset">Dataset</resourceType>
+  <subjects>
+    <subject valueURI="">bibliographical databases</subject>
+    <subject valueURI="">Czech literature</subject>
+    <subject valueURI="">literary science</subject>
+    <subject valueURI="">bibliographic dataset CLB</subject>
+    <subject subjectScheme="Fields of Science and Technology (FOS)" schemeURI="http://www.oecd.org/science/inno/38235147.pdf" valueURI="">FOS: Languages and Literature</subject>
+  </subjects>
+  <dates>
+    <date dateType="Issued">2026-11-30</date>
+  </dates>
+  <language>cs</language>
+  <version>7</version>
+  <alternateIdentifiers>
+    <alternateIdentifier alternateIdentifierType="Handle">https://hdl.handle.net/11104/0383705</alternateIdentifier>
+  </alternateIdentifiers>
+  <relatedIdentifiers>
+    <relatedIdentifier relatedIdentifierType="DOI" relationType="IsNewVersionOf">https://doi.org/10.57680/asep.0649071</relatedIdentifier>
+  </relatedIdentifiers>
+  <descriptions>
+    <description xml:lang="cs" descriptionType="Abstract">Dataset obsahuje soubor dat těchto bibliografických databází, které jsou zpracovávány a zpřístupňovány při ČLB: Retrospektivní bibliografie české literatury 1770–1945, ALKARO – Almanachy, kalendáře, ročenky v českých zemích 1801–1945, Současná bibliografie (od roku 1945), Bibliografie českého literárního internetu, Bibliografie českého literárního samizdatu, Bibliografie českého literárního exilu (1948–1989), Český literární exil 1948–1989, Česká literatura v překladu, Bohemistické konsorcium.</description>
+    <description xml:lang="en" descriptionType="Abstract">The dataset contains data from the following bibliographic databases, which are processed and made available by the CLB: Retrospective Bibliography of Czech Literature 1770-1945, ALKARO - Almanacs, Calendars and Yearbooks in the Czech Lands 1801-1945, Current Bibliography (since 1945), Czech Literary Web Bibliography, Czech Literary Samizdat Bibliography, Czech Literature of Exile Bibliography (1948-1989), Czech Literary Exile 1948–1989, Czech Literature in Translation and Czech Literary Studies Consortium.</description>
+  </descriptions>
+  <sizes>
+    <size>1.6 KB</size>
+    <size>1.7 KB</size>
+    <size>529 MB</size>
+  </sizes>
+  <rightsList>
+    <rights xml:lang="en" schemeURI="https://spdx.org/licenses/" rightsIdentifierScheme="SPDX" rightsIdentifier="CC-BY-NC-SA-4.0" rightsURI="https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode">Creative Commons Attribution Non Commercial Share Alike 4.0 International</rights>
+  </rightsList>
+    <geoLocations>
+      <geoLocation>
+      <geoLocationPlace>CZ, Praha</geoLocationPlace>
+      </geoLocation>
+    </geoLocations>
+  <fundingReferences>
+    <fundingReference>
+      <funderName>Ministry of Education, Youth and Sports (MEYS)</funderName>
+      <funderIdentifier funderIdentifierType="ROR">https://ror.org/037n8p820</funderIdentifier>
+      <awardNumber>LM2023043</awardNumber>
+      <awardTitle>Česká literární bibliografie</awardTitle>
+    </fundingReference>
+    <fundingReference>
+      <funderName>Czech Academy of Sciences</funderName>
+      <funderIdentifier funderIdentifierType="ROR">https://ror.org/053avzc18</funderIdentifier>
+      <awardNumber>RVO:68378068</awardNumber>
+    </fundingReference>
+  </fundingReferences>
+</resource>

@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<vocabularies>
+  <list id="AgentRole">
+    <concept code="Creator" cs="Autor" en="Creator" iri="https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator"/>
+    <concept code="Publisher" cs="Vydavatel" en="Publisher" iri="https://vocabs.ccmm.cz/registry/codelist/AgentRole/Publisher"/>
+    <concept code="DataManager" cs="Správce dat" en="Data Manager" iri="https://vocabs.ccmm.cz/registry/codelist/AgentRole/Contributor/DataManager"/>
+  </list>
+  <list id="AlternateTitle">
+    <concept code="AlternativeTitle" cs="Alternativní název" en="Alternative Title" iri="https://vocabs.ccmm.cz/registry/codelist/AlternateTitle/AlternativeTitle"/>
+    <concept code="Subtitle" cs="Podnázev" en="Subtitle" iri="https://vocabs.ccmm.cz/registry/codelist/AlternateTitle/Subtitle"/>
+    <concept code="TranslatedTitle" cs="Přeložený název" en="Translated Title" iri="https://vocabs.ccmm.cz/registry/codelist/AlternateTitle/TranslatedTitle"/>
+    <concept code="Other" cs="Jiný" en="Other" iri="https://vocabs.ccmm.cz/registry/codelist/AlternateTitle/Other"/>
+  </list>
+  <list id="DescriptionType">
+    <concept code="Abstract" cs="Abstrakt" en="Abstract" iri="https://vocabs.ccmm.cz/registry/codelist/DescriptionType/Abstract"/>
+    <concept code="Methods" cs="Metodologie" en="Methods" iri="https://vocabs.ccmm.cz/registry/codelist/DescriptionType/Methods"/>
+    <concept code="SeriesInformation" cs="Informace o sérii" en="Series Information" iri="https://vocabs.ccmm.cz/registry/codelist/DescriptionType/SeriesInformation"/>
+    <concept code="TableOfContents" cs="Obsah" en="Table Of Contents" iri="https://vocabs.ccmm.cz/registry/codelist/DescriptionType/TableOfContents"/>
+    <concept code="TechnicalInfo" cs="Technická informace" en="Technical Info" iri="https://vocabs.ccmm.cz/registry/codelist/DescriptionType/TechnicalInfo"/>
+    <concept code="Other" cs="Jiný" en="Other" iri="https://vocabs.ccmm.cz/registry/codelist/DescriptionType/Other"/>
+  </list>
+  <list id="TimeReference">
+    <concept code="Accepted" cs="Datum přijetí" en="Date Accepted" iri="https://vocabs.ccmm.cz/registry/codelist/TimeReference/Accepted"/>
+    <concept code="Available" cs="Datum zveřejnění" en="Date Available" iri="https://vocabs.ccmm.cz/registry/codelist/TimeReference/Available"/>
+    <concept code="Copyrighted" cs="Datum udělení copyrightu" en="Date Copyrighted" iri="https://vocabs.ccmm.cz/registry/codelist/TimeReference/Copyrighted"/>
+    <concept code="Collected" cs="Datum sběru" en="Date Collected" iri="https://vocabs.ccmm.cz/registry/codelist/TimeReference/Collected"/>
+    <concept code="Coverage" cs="Časové pokrytí" en="Date Coverage" iri="https://vocabs.ccmm.cz/registry/codelist/TimeReference/Coverage"/>
+    <concept code="Created" cs="Datum vytvoření" en="Date Created" iri="https://vocabs.ccmm.cz/registry/codelist/TimeReference/Created"/>
+    <concept code="Issued" cs="Datum vydání" en="Date Issued" iri="https://vocabs.ccmm.cz/registry/codelist/TimeReference/Issued"/>
+    <concept code="Submitted" cs="Datum podání" en="Date Submitted" iri="https://vocabs.ccmm.cz/registry/codelist/TimeReference/Submitted"/>
+    <concept code="Updated" cs="Datum aktualizace" en="Date Updated" iri="https://vocabs.ccmm.cz/registry/codelist/TimeReference/Updated"/>
+    <concept code="Valid" cs="Datum platnosti" en="Date Valid" iri="https://vocabs.ccmm.cz/registry/codelist/TimeReference/Valid"/>
+    <concept code="Withdrawn" cs="Datum odstranění" en="Date Withdrawn" iri="https://vocabs.ccmm.cz/registry/codelist/TimeReference/Withdrawn"/>
+    <concept code="Other" cs="Jiné datum" en="Other date" iri="https://vocabs.ccmm.cz/registry/codelist/TimeReference/Other"/>
+  </list>
+  <list id="SubjectCategory">
+    <concept code="FOS: Physical sciences" cs="Fyzikální vědy" en="Physical sciences" iri="https://vocabs.ccmm.cz/registry/codelist/SubjectCategory/10000/10300" classification="10300"/>
+    <concept code="FOS: Biological sciences" cs="Biologie" en="Biological sciences" iri="https://vocabs.ccmm.cz/registry/codelist/SubjectCategory/10000/10600" classification="10600"/>
+    <concept code="FOS: Civil engineering" cs="Stavební inženýrství" en="Civil engineering" iri="https://vocabs.ccmm.cz/registry/codelist/SubjectCategory/20000/20100" classification="20100"/>
+    <concept code="FOS: Agriculture, Forestry, and Fisheries" cs="Zemědělství, lesnictví, rybářství" en="Agriculture, forestry and fisheries" iri="https://vocabs.ccmm.cz/registry/codelist/SubjectCategory/40000/40100" classification="40100"/>
+    <concept code="FOS: History and Archaeology" cs="Historie a archeologie" en="History and archaeology" iri="https://vocabs.ccmm.cz/registry/codelist/SubjectCategory/60000/60100" classification="60100"/>
+    <concept code="FOS: Languages and Literature" cs="Jazyky a literatura" en="Languages and literature" iri="https://vocabs.ccmm.cz/registry/codelist/SubjectCategory/60000/60200" classification="60200"/>
+  </list>
+  <list id="LocationRelation">
+    <concept code="Other" cs="Jiné" en="Other" iri="https://vocabs.ccmm.cz/registry/codelist/LocationRelation/Other"/>
+  </list>
+  <list id="RelationType">
+    <concept code="IsVersionOf" cs="je verzí" en="is version of" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/IsVersionOf"/>
+    <concept code="HasVersion" cs="má verzi" en="has version" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/HasVersion"/>
+    <concept code="IsPartOf" cs="je součástí" en="is part of" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/IsPartOf"/>
+    <concept code="HasPart" cs="má část/i" en="has part" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/HasPart"/>
+    <concept code="IsReviewedBy" cs="je recenzován (čím)" en="is reviewed by" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/IsReviewedBy"/>
+    <concept code="Reviews" cs="recenzuje (co)" en="reviews" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/Reviews"/>
+    <concept code="IsCompiledBy" cs="kompilován (čím)" en="is compiled by" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/IsCompiledBy"/>
+    <concept code="Compiles" cs="kompiluje (co)" en="compiles" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/Compiles"/>
+    <concept code="IsReferencedBy" cs="je na něj odkazováno z (čeho)" en="is referenced by" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/IsReferencedBy"/>
+    <concept code="References" cs="odkazuje (na co)" en="references" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/References"/>
+    <concept code="IsCitedBy" cs="je citován (čím)" en="is cited by" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/IsCitedBy"/>
+    <concept code="Cites" cs="cituje (co)" en="cites" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/Cites"/>
+    <concept code="IsSupplementTo" cs="je doplňkem k (čemu)" en="is supplement to" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/IsSupplementTo"/>
+    <concept code="IsSupplementedBy" cs="má doplněk" en="is supplemented by" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/IsSupplementedBy"/>
+    <concept code="Describes" cs="popisuje (co)" en="describes" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/Describes"/>
+    <concept code="IsDescribedBy" cs="je popsán (čím)" en="is described by" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/IsDescribedBy"/>
+    <concept code="IsPublishedIn" cs="je publikován v" en="is published in" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/IsPublishedIn"/>
+    <concept code="IsRequiredBy" cs="je požadován (čím)" en="is required by" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/IsRequiredBy"/>
+    <concept code="Requires" cs="požaduje (co)" en="requires" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/Requires"/>
+    <concept code="IsContinuedBy" cs="je pokračováním (čeho)" en="is continued by" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/IsContinuedBy"/>
+    <concept code="Continues" cs="pokračuje (čím)" en="continues" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/Continues"/>
+    <concept code="HasMetadata" cs="má metadata" en="has metadata" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/HasMetadata"/>
+    <concept code="IsMetadataFor" cs="je metadaty pro" en="is metadata for" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/IsMetadataFor"/>
+    <concept code="IsNewVersionOf" cs="je novou verzí (čeho)" en="is new version of" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/IsNewVersionOf"/>
+    <concept code="IsPreviousVersionOf" cs="je předchozí verzí (čeho)" en="is previous version of" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/IsPreviousVersionOf"/>
+    <concept code="IsDocumentedBy" cs="je zdokumentován (čím)" en="is documented by" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/IsDocumentedBy"/>
+    <concept code="Documents" cs="dokumentuje (co)" en="documents" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/Documents"/>
+    <concept code="IsVariantFormOf" cs="je variantou (čeho)" en="is variant form of" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/IsVariantFormOf"/>
+    <concept code="IsOriginalFormOf" cs="je původní variantou (čeho)" en="is original form of" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/IsOriginalFormOf"/>
+    <concept code="IsIdenticalTo" cs="je identický s" en="is identical to" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/IsIdenticalTo"/>
+    <concept code="IsDerivedFrom" cs="je odvozen od (čeho)" en="is derived from" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/IsDerivedFrom"/>
+    <concept code="IsSourceOf" cs="je zdrojem odvozené verze" en="is source of" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/IsSourceOf"/>
+    <concept code="Obsoletes" cs="nahrazuje (co)" en="obsoletes" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/Obsoletes"/>
+    <concept code="IsObsoletedBy" cs="je nahrazen (čím)" en="is obsoleted by" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/IsObsoletedBy"/>
+    <concept code="IsTranslationOf" cs="je překladem (čeho)" en="is translation of" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/IsTranslationOf"/>
+    <concept code="HasTranslation" cs="má překlad" en="has translation" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/HasTranslation"/>
+    <concept code="IsCollectedBy" cs="je sbírán (čím)" en="is collected by" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/IsCollectedBy"/>
+    <concept code="Collects" cs="sbírá" en="collects" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/Collects"/>
+    <concept code="Other" cs="jiná role" en="other" iri="https://vocabs.ccmm.cz/registry/codelist/RelationType/Other"/>
+  </list>
+  <list id="ResourceType">
+    <concept code="Dataset" iri="http://purl.org/coar/resource_type/c_ddb1" cs="datová sada" en="dataset"/>
+    <concept code="Image" iri="http://purl.org/coar/resource_type/c_ecc8" cs="statický obraz" en="still image"/>
+  </list>
+  <list id="Language">
+    <concept code="cs" iri="http://publications.europa.eu/resource/authority/language/CES" cs="čeština" en="Czech"/>
+    <concept code="en" iri="http://publications.europa.eu/resource/authority/language/ENG" cs="angličtina" en="English"/>
+  </list>
+  <list id="Access">
+    <concept code="c_abf2" iri="http://purl.org/coar/access_right/c_abf2" cs="otevřený přístup" en="open access"/>
+    <concept code="c_f1cf" iri="http://purl.org/coar/access_right/c_f1cf" cs="embargovaný přístup" en="embargoed access"/>
+    <concept code="c_16ec" iri="http://purl.org/coar/access_right/c_16ec" cs="omezený přístup" en="restricted access"/>
+    <concept code="c_14cb" iri="http://purl.org/coar/access_right/c_14cb" cs="přístup pouze k metadatům" en="metadata only access"/>
+  </list>
+</vocabularies>

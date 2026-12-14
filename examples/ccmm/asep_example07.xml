@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataset xmlns="https://schema.ccmm.cz/research-data/2.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://schema.ccmm.cz/research-data/2.0 https://model.ccmm.cz/research-data/dataset/schema.xsd">
+   <iri>https://doi.org/10.57680/asep.0654326</iri>
+   <metadata_identification>
+      <qualified_attribution>
+         <attributed_agent>
+            <organization>
+               <iri>https://www.lib.cas.cz/</iri>
+               <name>Knihovna AV ČR, v. v. i.</name>
+            </organization>
+         </attributed_agent>
+         <role>
+            <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Contributor/DataManager</iri>
+            <label xml:lang="cs">Správce dat</label>
+            <label xml:lang="en">Data Manager</label>
+         </role>
+      </qualified_attribution>
+      <date_updated>2026-12-14</date_updated>
+      <conforms_to_standard>
+         <iri>https://schema.ccmm.cz/research-data/2.0.0</iri>
+         <label xml:lang="en">Czech Core Metadata Model for Research Data 2.0.0</label>
+      </conforms_to_standard>
+      <original_repository>
+         <iri>https://asep.lib.cas.cz/</iri>
+         <label xml:lang="en">ASEP Repository</label>
+         <description xml:lang="cs">Datový repozitář ASEP Akademie věd České republiky.</description>
+         <qualified_attribution>
+            <attributed_agent>
+               <organization>
+                  <iri>https://www.lib.cas.cz/</iri>
+                  <name>Knihovna AV ČR, v. v. i.</name>
+               </organization>
+            </attributed_agent>
+            <role>
+               <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Publisher</iri>
+               <label xml:lang="cs">Vydavatel</label>
+               <label xml:lang="en">Publisher</label>
+            </role>
+         </qualified_attribution>
+      </original_repository>
+   </metadata_identification>
+   <identifier>
+      <iri>https://doi.org/10.57680/asep.0654326</iri>
+      <value>10.57680/asep.0654326</value>
+      <scheme>
+         <iri>https://doi.org/</iri>
+         <label xml:lang="und">DOI</label>
+         <notation>DOI</notation>
+      </scheme>
+   </identifier>
+   <identifier>
+      <iri>https://hdl.handle.net/11104/0382337</iri>
+      <value>11104/0382337</value>
+      <scheme>
+         <iri>https://hdl.handle.net/</iri>
+         <label xml:lang="und">Handle</label>
+         <notation>Handle</notation>
+      </scheme>
+   </identifier>
+   <title>Raw Data Cervinka JMEDCHEM 2026</title>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <name>Červinka, Jakub</name>
+            <given_name>Jakub</given_name>
+            <family_name>Červinka</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/00angvn73</iri>
+                  <value>00angvn73</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Biophysics</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0009-0009-3032-953X</iri>
+               <value>0009-0009-3032-953X</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/LPP-5507-2024</iri>
+               <value>https://www.webofscience.com/wos/author/record/LPP-5507-2024</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Sharkawy, Sofia</name>
+            <given_name>Sofia</given_name>
+            <family_name>Sharkawy</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/00angvn73</iri>
+                  <value>00angvn73</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Biophysics</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0003-4381-8403</iri>
+               <value>0000-0003-4381-8403</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/AGM-8925-2022</iri>
+               <value>https://www.webofscience.com/wos/author/record/AGM-8925-2022</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Novohradský, Vojtěch</name>
+            <given_name>Vojtěch</given_name>
+            <family_name>Novohradský</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/00angvn73</iri>
+                  <value>00angvn73</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Biophysics</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0003-2706-6491</iri>
+               <value>0000-0003-2706-6491</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/H-1934-2014</iri>
+               <value>https://www.webofscience.com/wos/author/record/H-1934-2014</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Kostrhunová, Hana</name>
+            <given_name>Hana</given_name>
+            <family_name>Kostrhunová</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/00angvn73</iri>
+                  <value>00angvn73</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of Biophysics</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <organization>
+            <iri>https://www.lib.cas.cz/</iri>
+            <name>Knihovna AV ČR, v. v. i.</name>
+         </organization>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Publisher</iri>
+         <label xml:lang="cs">Vydavatel</label>
+         <label xml:lang="en">Publisher</label>
+      </role>
+   </qualified_attribution>
+   <publication_year>2026</publication_year>
+   <time_reference>
+      <temporal_representation>
+         <time_instant>
+            <date>2026-10-26</date>
+         </time_instant>
+      </temporal_representation>
+      <date_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/TimeReference/Issued</iri>
+         <label xml:lang="cs">Datum vydání</label>
+         <label xml:lang="en">Date Issued</label>
+      </date_type>
+   </time_reference>
+   <resource_type>
+      <iri>http://purl.org/coar/resource_type/c_ecc8</iri>
+      <label xml:lang="cs">statický obraz</label>
+      <label xml:lang="en">still image</label>
+   </resource_type>
+   <primary_language>
+      <iri>http://publications.europa.eu/resource/authority/language/ENG</iri>
+      <label xml:lang="cs">angličtina</label>
+      <label xml:lang="en">English</label>
+   </primary_language>
+   <access_rights>
+      <iri>http://purl.org/coar/access_right/c_abf2</iri>
+      <label xml:lang="cs">otevřený přístup</label>
+      <label xml:lang="en">open access</label>
+   </access_rights>
+   <subject>
+      <iri>https://vocabs.ccmm.cz/registry/codelist/SubjectCategory/10000/10600</iri>
+      <label xml:lang="cs">Biologie</label>
+      <label xml:lang="en">Biological sciences</label>
+      <classification_code>10600</classification_code>
+      <subject_scheme>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/SubjectCategory/</iri>
+         <label xml:lang="en">Subject Category</label>
+      </subject_scheme>
+   </subject>
+   <keyword xml:lang="und">Diiron complexes</keyword>
+   <keyword xml:lang="und">mitochondrial damage</keyword>
+   <keyword xml:lang="und">anticancer activity</keyword>
+   <description>
+      <description_text xml:lang="en">This archive contains microscopic and gel data used in the paper by Cervinka et al in Journal of Medicinal Chemistry, https://doi.org/10.1021/acs.jmedchem.6c01542 Images are provided in standard TIF, JPG or PNG format.  Additional information is  available in the attached dataset documentation within the .txt files.</description_text>
+      <description_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/DescriptionType/Abstract</iri>
+         <label xml:lang="cs">Abstrakt</label>
+         <label xml:lang="en">Abstract</label>
+      </description_type>
+   </description>
+   <funding_reference>
+      <local_identifier>RVO:68081707</local_identifier>
+      <funder>
+         <organization>
+            <identifier>
+               <iri>https://ror.org/053avzc18</iri>
+               <value>053avzc18</value>
+               <scheme>
+                  <iri>https://ror.org/</iri>
+                  <label xml:lang="und">ROR</label>
+                  <notation>ROR</notation>
+               </scheme>
+            </identifier>
+            <name>Czech Academy of Sciences</name>
+         </organization>
+      </funder>
+   </funding_reference>
+   <related_resource>
+      <identifier>
+         <iri>https://hdl.handle.net/11104/0382286</iri>
+         <value>https://hdl.handle.net/11104/0382286</value>
+         <scheme>
+            <iri>https://www.rfc-editor.org/rfc/rfc3986</iri>
+            <label xml:lang="und">URL</label>
+            <notation>URL</notation>
+         </scheme>
+      </identifier>
+      <resource_url>https://hdl.handle.net/11104/0382286</resource_url>
+      <resource_relation_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/RelationType/IsDocumentedBy</iri>
+         <label xml:lang="cs">je zdokumentován (čím)</label>
+         <label xml:lang="en">is documented by</label>
+      </resource_relation_type>
+   </related_resource>
+   <distribution>
+      <distribution_downloadable_file>
+         <title>Raw_Data_Cervinka_JMEDCHEM_2026.zip</title>
+         <access_url>https://hdl.handle.net/11104/0382337</access_url>
+         <download_url>
+            <iri>https://asep.lib.cas.cz/arl-cav/cs/csg/?repo=crepo1&amp;key=24261021385</iri>
+         </download_url>
+         <format>
+            <iri>http://publications.europa.eu/resource/authority/file-type/ZIP</iri>
+            <label xml:lang="und">ZIP</label>
+         </format>
+         <media_type>
+            <iri>https://www.iana.org/assignments/media-types/application/zip</iri>
+            <label xml:lang="und">application/zip</label>
+         </media_type>
+         <byte_size>11968280</byte_size>
+         <rights>
+            <iri>http://purl.org/coar/access_right/c_abf2</iri>
+            <label xml:lang="cs">otevřený přístup</label>
+            <label xml:lang="en">open access</label>
+         </rights>
+         <licence>
+            <iri>https://creativecommons.org/licenses/by/4.0/legalcode</iri>
+            <title xml:lang="en">Creative Commons Attribution 4.0 International</title>
+         </licence>
+      </distribution_downloadable_file>
+   </distribution>
+</dataset>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resource xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://datacite.org/schema/kernel-4e" xsi:schemaLocation="http://datacite.org/schema/kernel-4 http://schema.datacite.org/meta/kernel-4/metadata.xsd">
+  <identifier identifierType="DOI">10.57680/asep.0656298</identifier>
+  <creators>
+    <creator>
+      <creatorName nameType="Personal">Urushadze, Shota</creatorName>
+      <givenName>Shota</givenName>
+      <familyName>Urushadze</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0002-0009-8306</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/H-2150-2014</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.scopus.com/authid/detail.uri?authorId=6507471737</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/01hxbnq19" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Theoretical and Applied Mechanics</affiliation>
+    </creator>
+  </creators>
+  <titles>
+    <title xml:lang="en">Optimal span lengths for mitigating train-induced resonance in seismically isolated bridges</title>
+  </titles>
+  <publisher>ASEP Repository</publisher>
+  <publicationYear>2026</publicationYear>
+  <resourceType resourceTypeGeneral="Dataset">Dataset</resourceType>
+  <subjects>
+    <subject valueURI="">critical span</subject>
+    <subject valueURI="">high-speed rail</subject>
+    <subject valueURI="">optimal span</subject>
+    <subject valueURI="">resonance</subject>
+    <subject valueURI="">vehicle-bridge interaction</subject>
+    <subject valueURI="">elastically supported beam</subject>
+    <subject subjectScheme="Fields of Science and Technology (FOS)" schemeURI="http://www.oecd.org/science/inno/38235147.pdf" valueURI="">FOS: Civil engineering</subject>
+  </subjects>
+  <dates>
+    <date dateType="Issued">2026-12-01</date>
+  </dates>
+  <language>en</language>
+  <alternateIdentifiers>
+    <alternateIdentifier alternateIdentifierType="Handle">https://hdl.handle.net/11104/0383762</alternateIdentifier>
+  </alternateIdentifiers>
+  <relatedIdentifiers>
+    <relatedIdentifier relatedIdentifierType="URL" relationType="IsDocumentedBy">https://hdl.handle.net/11104/0377803</relatedIdentifier>
+  </relatedIdentifiers>
+  <descriptions>
+    <description xml:lang="en" descriptionType="Abstract">The present dataset is the result of a research study focused on the dynamic behaviour of seismically isolated high-speed railway bridges and the mitigation of train-induced resonance. The research investigates the influence of elastic support conditions on the identification of optimal and critical bridge span lengths using a wavenumber–amplitude spectral envelope approach. The dataset includes measured vertical rail irregularities used as excitation input for numerical simulations of coupled train–bridge systems. Furthermore, it contains modal wavenumber–amplitude spectra describing resonance amplification and vibration cancellation phenomena in elastically supported beams. The numerical results enable a comparison of the maximum vertical accelerations of simply supported and elastically supported bridges, as well as train vehicles, under various travelling speeds. The aim of publishing this dataset is to provide a reference for future researchers.</description>
+  </descriptions>
+  <sizes>
+    <size>83.4 KB</size>
+  </sizes>
+  <rightsList>
+    <rights xml:lang="en" schemeURI="https://spdx.org/licenses/" rightsIdentifierScheme="SPDX" rightsIdentifier="CC-BY-4.0" rightsURI="https://creativecommons.org/licenses/by/4.0/legalcode">Creative Commons Attribution 4.0 International</rights>
+  </rightsList>
+  <fundingReferences>
+    <fundingReference>
+      <funderName>Czech Science Foundation (CSF)</funderName>
+      <funderIdentifier funderIdentifierType="ROR">https://ror.org/01pv73b02</funderIdentifier>
+      <awardNumber>GC21-32122J</awardNumber>
+      <awardTitle>Monitorování stavu závěsné mostni konstrukce skenování vozidlem</awardTitle>
+    </fundingReference>
+    <fundingReference>
+      <funderName>Ministry of Education, Youth and Sports (MEYS)</funderName>
+      <funderIdentifier funderIdentifierType="ROR">https://ror.org/037n8p820</funderIdentifier>
+      <awardNumber>EH23_020/0008487</awardNumber>
+      <awardTitle>Inovativní metody diagnostiky materiálů a monitoringu inženýrské infrastruktury pro zvýšení její odolnosti a životnosti (INODIN)</awardTitle>
+    </fundingReference>
+    <fundingReference>
+      <funderName>Czech Academy of Sciences</funderName>
+      <funderIdentifier funderIdentifierType="ROR">https://ror.org/053avzc18</funderIdentifier>
+      <awardNumber>RVO:68378297</awardNumber>
+    </fundingReference>
+  </fundingReferences>
+</resource>

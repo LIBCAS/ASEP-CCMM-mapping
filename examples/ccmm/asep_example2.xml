@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataset xmlns="https://schema.ccmm.cz/research-data/2.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://schema.ccmm.cz/research-data/2.0 https://model.ccmm.cz/research-data/dataset/schema.xsd">
+   <iri>https://doi.org/10.57680/asep.0656868</iri>
+   <metadata_identification>
+      <qualified_attribution>
+         <attributed_agent>
+            <organization>
+               <iri>https://www.lib.cas.cz/</iri>
+               <name>Knihovna AV ČR, v. v. i.</name>
+            </organization>
+         </attributed_agent>
+         <role>
+            <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Contributor/DataManager</iri>
+            <label xml:lang="cs">Správce dat</label>
+            <label xml:lang="en">Data Manager</label>
+         </role>
+      </qualified_attribution>
+      <date_updated>2026-12-14</date_updated>
+      <conforms_to_standard>
+         <iri>https://schema.ccmm.cz/research-data/2.0.0</iri>
+         <label xml:lang="en">Czech Core Metadata Model for Research Data 2.0.0</label>
+      </conforms_to_standard>
+      <original_repository>
+         <iri>https://asep.lib.cas.cz/</iri>
+         <label xml:lang="en">ASEP Repository</label>
+         <description xml:lang="cs">Datový repozitář ASEP Akademie věd České republiky.</description>
+         <qualified_attribution>
+            <attributed_agent>
+               <organization>
+                  <iri>https://www.lib.cas.cz/</iri>
+                  <name>Knihovna AV ČR, v. v. i.</name>
+               </organization>
+            </attributed_agent>
+            <role>
+               <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Publisher</iri>
+               <label xml:lang="cs">Vydavatel</label>
+               <label xml:lang="en">Publisher</label>
+            </role>
+         </qualified_attribution>
+      </original_repository>
+   </metadata_identification>
+   <identifier>
+      <iri>https://doi.org/10.57680/asep.0656868</iri>
+      <value>10.57680/asep.0656868</value>
+      <scheme>
+         <iri>https://doi.org/</iri>
+         <label xml:lang="und">DOI</label>
+         <notation>DOI</notation>
+      </scheme>
+   </identifier>
+   <identifier>
+      <iri>https://hdl.handle.net/11104/0384303</iri>
+      <value>11104/0384303</value>
+      <scheme>
+         <iri>https://hdl.handle.net/</iri>
+         <label xml:lang="und">Handle</label>
+         <notation>Handle</notation>
+      </scheme>
+   </identifier>
+   <title>Výstavní panely k tématu: Karel Weirich (1906–1981). Český Říman v protinacistickém odboji</title>
+   <alternate_title>
+      <title xml:lang="en">Exhibition Panels: Karel Weirich (1906–1981). A Czech Roman in the Anti-Nazi Resistance</title>
+      <alternate_title_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AlternateTitle/TranslatedTitle</iri>
+         <label xml:lang="cs">Přeložený název</label>
+         <label xml:lang="en">Translated Title</label>
+      </alternate_title_type>
+   </alternate_title>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0001-7368-8588</iri>
+               <value>0000-0001-7368-8588</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/AAI-1052-2020</iri>
+               <value>https://www.webofscience.com/wos/author/record/AAI-1052-2020</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.scopus.com/authid/detail.uri?authorId=25627532100</iri>
+               <value>https://www.scopus.com/authid/detail.uri?authorId=25627532100</value>
+               <scheme>
+                  <iri>https://www.scopus.com/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Černušák, Tomáš</name>
+            <given_name>Tomáš</given_name>
+            <family_name>Černušák</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/03tybc759</iri>
+                  <value>03tybc759</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of History</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <name>Helan, P.</name>
+            <given_name>P.</given_name>
+            <family_name>Helan</family_name>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <person>
+            <identifier>
+               <iri>https://orcid.org/0000-0002-7662-1159</iri>
+               <value>0000-0002-7662-1159</value>
+               <scheme>
+                  <iri>https://orcid.org/</iri>
+                  <label xml:lang="und">ORCID</label>
+                  <notation>ORCID</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.webofscience.com/wos/author/record/M-7071-2019</iri>
+               <value>https://www.webofscience.com/wos/author/record/M-7071-2019</value>
+               <scheme>
+                  <iri>https://www.webofscience.com/wos/author/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <identifier>
+               <iri>https://www.scopus.com/authid/detail.uri?authorId=57218565041</iri>
+               <value>https://www.scopus.com/authid/detail.uri?authorId=57218565041</value>
+               <scheme>
+                  <iri>https://www.scopus.com/</iri>
+                  <label xml:lang="und">Other</label>
+                  <notation>Other</notation>
+               </scheme>
+            </identifier>
+            <name>Vytlačil, Lukáš M.</name>
+            <given_name>Lukáš M.</given_name>
+            <family_name>Vytlačil</family_name>
+            <affiliation>
+               <identifier>
+                  <iri>https://ror.org/03tybc759</iri>
+                  <value>03tybc759</value>
+                  <scheme>
+                     <iri>https://ror.org/</iri>
+                     <label xml:lang="und">ROR</label>
+                     <notation>ROR</notation>
+                  </scheme>
+               </identifier>
+               <name>Czech Academy of Sciences, Institute of History</name>
+            </affiliation>
+         </person>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Creator</iri>
+         <label xml:lang="cs">Autor</label>
+         <label xml:lang="en">Creator</label>
+      </role>
+   </qualified_attribution>
+   <qualified_attribution>
+      <attributed_agent>
+         <organization>
+            <iri>https://www.lib.cas.cz/</iri>
+            <name>Knihovna AV ČR, v. v. i.</name>
+         </organization>
+      </attributed_agent>
+      <role>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/AgentRole/Publisher</iri>
+         <label xml:lang="cs">Vydavatel</label>
+         <label xml:lang="en">Publisher</label>
+      </role>
+   </qualified_attribution>
+   <publication_year>2026</publication_year>
+   <time_reference>
+      <temporal_representation>
+         <time_instant>
+            <date>2026-12-09</date>
+         </time_instant>
+      </temporal_representation>
+      <date_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/TimeReference/Issued</iri>
+         <label xml:lang="cs">Datum vydání</label>
+         <label xml:lang="en">Date Issued</label>
+      </date_type>
+   </time_reference>
+   <resource_type>
+      <iri>http://purl.org/coar/resource_type/c_ddb1</iri>
+      <label xml:lang="cs">datová sada</label>
+      <label xml:lang="en">dataset</label>
+   </resource_type>
+   <primary_language>
+      <iri>http://publications.europa.eu/resource/authority/language/CES</iri>
+      <label xml:lang="cs">čeština</label>
+      <label xml:lang="en">Czech</label>
+   </primary_language>
+   <access_rights>
+      <iri>http://purl.org/coar/access_right/c_abf2</iri>
+      <label xml:lang="cs">otevřený přístup</label>
+      <label xml:lang="en">open access</label>
+   </access_rights>
+   <subject>
+      <iri>https://vocabs.ccmm.cz/registry/codelist/SubjectCategory/60000/60100</iri>
+      <label xml:lang="cs">Historie a archeologie</label>
+      <label xml:lang="en">History and archaeology</label>
+      <classification_code>60100</classification_code>
+      <subject_scheme>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/SubjectCategory/</iri>
+         <label xml:lang="en">Subject Category</label>
+      </subject_scheme>
+   </subject>
+   <keyword xml:lang="und">Karel Weirich</keyword>
+   <keyword xml:lang="und">anti-Nazi resistance</keyword>
+   <keyword xml:lang="und">Italy</keyword>
+   <keyword xml:lang="und">Czechoslovak emigration</keyword>
+   <description>
+      <description_text xml:lang="cs">Dataset obsahuje kompletní soubor 8 výstavních panelů k výstavě &amp;apos;Karel Weirich (1906–1981). Český Říman v protinacistickém odboji&amp;apos;. Panely formou odborných textů a dobového fotografického materiálu dokumentují život a exilové působení novináře a odbojáře Karla Weiricha ve Vatikánu a v Itálii během druhé světové války. Soubor je uložen v tiskové kvalitě ve formátu PDF se strojově čitelnou textovou vrstvou (full-text searchable), což umožňuje přímé vyhledávání v českých i italských textech.</description_text>
+      <description_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/DescriptionType/Abstract</iri>
+         <label xml:lang="cs">Abstrakt</label>
+         <label xml:lang="en">Abstract</label>
+      </description_type>
+   </description>
+   <description>
+      <description_text xml:lang="en">This dataset comprises a complete set of 8 exhibition panels created for the exhibition &amp;apos;Karel Weirich (1906–1981). A Czech Roman in the Anti-Nazi Resistance&amp;apos;. Through historical texts and archival photographs, the panels document the life and exile activities of the Czech journalist and resistance fighter Karel Weirich in the Vatican and Italy during World War II. The files are provided in print-ready PDF format containing machine-readable text layers, allowing full-text search across both Czech and Italian content.</description_text>
+      <description_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/DescriptionType/Abstract</iri>
+         <label xml:lang="cs">Abstrakt</label>
+         <label xml:lang="en">Abstract</label>
+      </description_type>
+   </description>
+   <funding_reference>
+      <local_identifier>RVO:67985963</local_identifier>
+      <funder>
+         <organization>
+            <identifier>
+               <iri>https://ror.org/053avzc18</iri>
+               <value>053avzc18</value>
+               <scheme>
+                  <iri>https://ror.org/</iri>
+                  <label xml:lang="und">ROR</label>
+                  <notation>ROR</notation>
+               </scheme>
+            </identifier>
+            <name>Czech Academy of Sciences</name>
+         </organization>
+      </funder>
+   </funding_reference>
+   <related_resource>
+      <identifier>
+         <iri>https://hdl.handle.net/11104/0383981</iri>
+         <value>https://hdl.handle.net/11104/0383981</value>
+         <scheme>
+            <iri>https://www.rfc-editor.org/rfc/rfc3986</iri>
+            <label xml:lang="und">URL</label>
+            <notation>URL</notation>
+         </scheme>
+      </identifier>
+      <resource_url>https://hdl.handle.net/11104/0383981</resource_url>
+      <resource_relation_type>
+         <iri>https://vocabs.ccmm.cz/registry/codelist/RelationType/IsDocumentedBy</iri>
+         <label xml:lang="cs">je zdokumentován (čím)</label>
+         <label xml:lang="en">is documented by</label>
+      </resource_relation_type>
+   </related_resource>
+   <distribution>
+      <distribution_downloadable_file>
+         <title>Weirich_exhibition panels_2026.zip</title>
+         <access_url>https://hdl.handle.net/11104/0384303</access_url>
+         <download_url>
+            <iri>https://asep.lib.cas.cz/arl-cav/cs/csg/?repo=crepo1&amp;key=87773890710</iri>
+         </download_url>
+         <format>
+            <iri>http://publications.europa.eu/resource/authority/file-type/ZIP</iri>
+            <label xml:lang="und">ZIP</label>
+         </format>
+         <media_type>
+            <iri>https://www.iana.org/assignments/media-types/application/zip</iri>
+            <label xml:lang="und">application/zip</label>
+         </media_type>
+         <byte_size>162613911</byte_size>
+         <rights>
+            <iri>http://purl.org/coar/access_right/c_abf2</iri>
+            <label xml:lang="cs">otevřený přístup</label>
+            <label xml:lang="en">open access</label>
+         </rights>
+         <licence>
+            <iri>https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode</iri>
+            <title xml:lang="en">Creative Commons Attribution Non Commercial No Derivatives 4.0 International</title>
+         </licence>
+      </distribution_downloadable_file>
+   </distribution>
+</dataset>

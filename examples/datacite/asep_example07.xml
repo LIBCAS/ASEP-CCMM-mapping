@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resource xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://datacite.org/schema/kernel-4e" xsi:schemaLocation="http://datacite.org/schema/kernel-4 http://schema.datacite.org/meta/kernel-4/metadata.xsd">
+  <identifier identifierType="DOI">10.57680/asep.0654326</identifier>
+  <creators>
+    <creator>
+      <creatorName nameType="Personal">Červinka, Jakub</creatorName>
+      <givenName>Jakub</givenName>
+      <familyName>Červinka</familyName>
+      <affiliation affiliationIdentifier="https://ror.org/00angvn73" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Biophysics</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Sharkawy, Sofia</creatorName>
+      <givenName>Sofia</givenName>
+      <familyName>Sharkawy</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0009-0009-3032-953X</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/LPP-5507-2024</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/00angvn73" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Biophysics</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Novohradský, Vojtěch</creatorName>
+      <givenName>Vojtěch</givenName>
+      <familyName>Novohradský</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0003-4381-8403</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/AGM-8925-2022</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/00angvn73" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Biophysics</affiliation>
+    </creator>
+    <creator>
+      <creatorName nameType="Personal">Kostrhunová, Hana</creatorName>
+      <givenName>Hana</givenName>
+      <familyName>Kostrhunová</familyName>
+      <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0003-2706-6491</nameIdentifier>
+      <nameIdentifier nameIdentifierScheme="Other" schemeURI="">https://www.webofscience.com/wos/author/record/H-1934-2014</nameIdentifier>
+      <affiliation affiliationIdentifier="https://ror.org/00angvn73" affiliationIdentifierScheme="ROR">Czech Academy of Sciences, Institute of Biophysics</affiliation>
+    </creator>
+  </creators>
+  <titles>
+    <title xml:lang="en">Raw Data Cervinka JMEDCHEM 2026</title>
+  </titles>
+  <publisher>ASEP Repository</publisher>
+  <publicationYear>2026</publicationYear>
+  <resourceType resourceTypeGeneral="Image">Image</resourceType>
+  <subjects>
+    <subject valueURI="">Diiron complexes</subject>
+    <subject valueURI="">mitochondrial damage</subject>
+    <subject valueURI="">anticancer activity</subject>
+    <subject subjectScheme="Fields of Science and Technology (FOS)" schemeURI="http://www.oecd.org/science/inno/38235147.pdf" valueURI="">FOS: Biological sciences</subject>
+  </subjects>
+  <dates>
+    <date dateType="Issued">2026-10-26</date>
+  </dates>
+  <language>en</language>
+  <alternateIdentifiers>
+    <alternateIdentifier alternateIdentifierType="Handle">https://hdl.handle.net/11104/0382337</alternateIdentifier>
+  </alternateIdentifiers>
+  <relatedIdentifiers>
+    <relatedIdentifier relatedIdentifierType="URL" relationType="IsDocumentedBy">https://hdl.handle.net/11104/0382286</relatedIdentifier>
+  </relatedIdentifiers>
+  <descriptions>
+    <description xml:lang="en" descriptionType="Abstract">This archive contains microscopic and gel data used in the paper by Cervinka et al in Journal of Medicinal Chemistry, https://doi.org/10.1021/acs.jmedchem.6c01542 Images are provided in standard TIF, JPG or PNG format.  Additional information is  available in the attached dataset documentation within the .txt files.</description>
+  </descriptions>
+  <sizes>
+    <size>12 MB</size>
+  </sizes>
+  <rightsList>
+    <rights xml:lang="en" schemeURI="https://spdx.org/licenses/" rightsIdentifierScheme="SPDX" rightsIdentifier="CC-BY-4.0" rightsURI="https://creativecommons.org/licenses/by/4.0/legalcode">Creative Commons Attribution 4.0 International</rights>
+  </rightsList>
+  <fundingReferences>
+    <fundingReference>
+      <funderName>Czech Academy of Sciences</funderName>
+      <funderIdentifier funderIdentifierType="ROR">https://ror.org/053avzc18</funderIdentifier>
+      <awardNumber>RVO:68081707</awardNumber>
+    </fundingReference>
+  </fundingReferences>
+</resource>
