@@ -4,7 +4,7 @@ Ve sloupci DataCite jsou cesty relativní k `resource`. Cesty CCMM jsou relativn
 
 ## Přehled mapování
 
-| DataCite ASEP nebo podklad | CCMM | Pravidlo |
+| DataCite ASEP  | CCMM | Pravidlo |
 |---|---|---|
 | `identifier[@identifierType='DOI']` | `iri`, `identifier` | Hodnota DOI bez resolveru, IRI v podobě `https://doi.org/<DOI>`. |
 | `alternateIdentifiers/alternateIdentifier` | `identifier` | U Handle se uloží samostatná hodnota, resolver IRI a schéma Handle. Handle je současně vstupem pro vyhledání stránky ASEP. |
