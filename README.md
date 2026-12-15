@@ -8,7 +8,7 @@ V tomto repozitáři najdete deset původních XML exportů z ASEP a jejich pře
 | --- | --- |
 | Původní XML exporty z ASEP | [examples/datacite](examples/datacite/) |
 | Hotová XML ve formátu CCMM | [examples/ccmm](examples/ccmm/) |
-| Pravidla převodu jednotlivých polí, například názvu, autora, DOI nebo licence | [Dokumentace mapování](docs/mapovani.md) |
+| Pravidla převodu jednotlivých polí, například názvu, autora, DOI nebo licence | [Mapování jednotlivých polí](docs/mapovani.md) |
 | Výsledek kontroly každého záznamu | [Přehled ověření](docs/overeni.tsv) |
 
 Původní a převedený soubor mají stejný název. Například [původní `example_08.xml`](examples/datacite/example_08.xml) odpovídá [převedenému `example_08.xml`](examples/ccmm/example_08.xml).
