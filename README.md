@@ -13,7 +13,6 @@ V tomto repozitáři najdete deset původních XML exportů z ASEP a jejich pře
 
 Původní a převedený soubor mají stejný název. Například [původní `example_08.xml`](examples/datacite/example_08.xml) odpovídá [převedenému `example_08.xml`](examples/ccmm/example_08.xml).
 
-U tohoto příkladu uvádí původní XML rok publikace `2026`, ale datum vydání spadá do roku `2025`. Ve výstupu se používá rok `2025`, aby se shodoval s datem vydání. Původní hodnota `2026` je ve výstupu zachována v poznámce. Stejné pravidlo se uplatnilo u `example_09.xml`.
 
 ## Jak převod funguje
 
